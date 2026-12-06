@@ -1,4 +1,4 @@
-# Incremental value of a 50-gene expression score for three-year mortality in patients with resected stage I–II lung adenocarcinoma
+# Incremental value of a 50-gene expression score for three-year mortality in patients with resected stage I–II lung adenocarcinoma: a multicohort study
 
 Yitao Wu · School of Basic Medical Sciences, Xinjiang Medical University · [ORCID](https://orcid.org/0009-0003-5875-3961)
 
