@@ -230,6 +230,7 @@ $results = (New-Item -ItemType Directory -Force -Path './s16-results').FullName
 
 python "$checks/numeric/prepare_moffitt.py" $revision $usMatrix $usAnnotation $usWorking
 Rscript --vanilla "$checks/numeric/review.R" $revision $usWorking $ukSelected $results
+python "$revision/RR_work/clinical_calibration/frozen_calibration.py" --revision $revision --matrix $usMatrix --annotation $usAnnotation --tracerx $ukSelected --out "$results/frozen_calibration.csv"  # Table S5c
 Rscript --vanilla "$checks/methods/patient_selection.R" $ukPatients $ukSelected "$results/patient_selection.csv"
 Rscript --vanilla "$checks/methods/region_review.R" $ukCache $revision $results
 python "$checks/methods/component_review.py" $revision $ukSelected $usMatrix $usAnnotation "$results/component_review.csv"
