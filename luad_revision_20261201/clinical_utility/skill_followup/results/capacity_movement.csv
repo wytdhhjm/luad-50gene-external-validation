@@ -1,0 +1,11 @@
+cohort,direction,n,observed_deaths,early_censored,known_alive
+GSE68465 external,enter_with_genes,6,1,1,4
+GSE68465 external,leave_with_genes,6,2,0,4
+GSE31210,enter_with_genes,6,0,1,5
+GSE31210,leave_with_genes,6,1,1,4
+GSE50081,enter_with_genes,4,2,0,2
+GSE50081,leave_with_genes,4,1,1,2
+GSE37745,enter_with_genes,4,2,0,2
+GSE37745,leave_with_genes,4,1,0,3
+GSE30219,enter_with_genes,12,6,0,6
+GSE30219,leave_with_genes,12,3,0,9

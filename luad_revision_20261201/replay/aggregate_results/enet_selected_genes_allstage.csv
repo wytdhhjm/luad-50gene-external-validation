@@ -1,0 +1,21 @@
+"model","gene","coefficient"
+"all-stage clinical + elastic net, lambda.min","ANP32B",0.00867264983282632
+"all-stage clinical + elastic net, lambda.min","CAMTA1",-0.0110069425743776
+"all-stage clinical + elastic net, lambda.min","DKK1",0.138148139093197
+"all-stage clinical + elastic net, lambda.min","EPHX3",-0.000756233695696784
+"all-stage clinical + elastic net, lambda.min","FKBP6",-0.0225677028140314
+"all-stage clinical + elastic net, lambda.min","GLS2",-0.0359297600220203
+"all-stage clinical + elastic net, lambda.min","HS3ST2",-0.00218310807025269
+"all-stage clinical + elastic net, lambda.min","LDHA",0.0644679017135152
+"all-stage clinical + elastic net, lambda.min","MAPK1IP1L",0.0108871582719268
+"all-stage clinical + elastic net, lambda.min","MYLIP",-0.0129811709546407
+"all-stage clinical + elastic net, lambda.min","MYOZ1",-0.0191585394362082
+"all-stage clinical + elastic net, lambda.min","NTSR1",0.0248842952460894
+"all-stage clinical + elastic net, lambda.min","PKP2",0.016724202758366
+"all-stage clinical + elastic net, lambda.min","RAD21L1",0.0150325200340044
+"all-stage clinical + elastic net, lambda.min","SHC1",0.0206474675225
+"all-stage clinical + elastic net, lambda.min","TEX14",-0.00776933635665912
+"all-stage clinical + elastic net, lambda.min","TFAP2A",0.0115254731392762
+"all-stage clinical + elastic net, lambda.min","TLE1",0.0910250258391451
+"all-stage clinical + elastic net, lambda.min","VEGFC",0.0123769496124222
+"all-stage clinical + elastic net, lambda.min","ZMYM6",-0.0049288193696723

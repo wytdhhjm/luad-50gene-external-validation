@@ -1,0 +1,65 @@
+cohort,model,comparison,max_absolute_error
+TCGA-LUAD,tn,breslow_baseline,1.1102230246251565e-16
+TCGA-LUAD,tn_genes,breslow_baseline,2.636779683484747e-16
+TCGA-LUAD,coarse,breslow_baseline,4.163336342344337e-17
+TCGA-LUAD,coarse_genes,breslow_baseline,1.6653345369377348e-16
+GSE68465 external,tn,independent_point,2.7755575615628914e-17
+GSE68465 external,tn,three_expanded_patient_bootstraps,1.1102230246251565e-16
+GSE68465 external,tn,riskRegression_point,5.551115123125783e-16
+GSE68465 external,tn_genes,independent_point,1.1102230246251565e-16
+GSE68465 external,tn_genes,three_expanded_patient_bootstraps,2.220446049250313e-16
+GSE68465 external,tn_genes,riskRegression_point,4.440892098500626e-16
+GSE68465 external,coarse,independent_point,2.220446049250313e-16
+GSE68465 external,coarse,three_expanded_patient_bootstraps,1.1102230246251565e-16
+GSE68465 external,coarse,riskRegression_point,4.163336342344337e-16
+GSE68465 external,coarse_genes,independent_point,2.220446049250313e-16
+GSE68465 external,coarse_genes,three_expanded_patient_bootstraps,1.1102230246251565e-16
+GSE68465 external,coarse_genes,riskRegression_point,1.6653345369377348e-16
+GSE68465 external,frozen_clinical,independent_point,2.220446049250313e-16
+GSE68465 external,frozen_clinical,three_expanded_patient_bootstraps,1.1102230246251565e-16
+GSE68465 external,frozen_clinical,riskRegression_point,3.608224830031759e-16
+GSE68465 external,frozen_clinical,archived_frozen_AUC_Brier,3.608224830031759e-16
+GSE68465 external,frozen_genes,independent_point,3.3306690738754696e-16
+GSE68465 external,frozen_genes,three_expanded_patient_bootstraps,1.1102230246251565e-16
+GSE68465 external,frozen_genes,riskRegression_point,2.220446049250313e-16
+GSE68465 external,frozen_genes,archived_frozen_AUC_Brier,2.220446049250313e-16
+GSE50081,tn,independent_point,2.220446049250313e-16
+GSE50081,tn,three_expanded_patient_bootstraps,1.1102230246251565e-16
+GSE50081,tn,riskRegression_point,3.0531133177191805e-16
+GSE50081,tn_genes,independent_point,1.1102230246251565e-16
+GSE50081,tn_genes,three_expanded_patient_bootstraps,1.1102230246251565e-16
+GSE50081,tn_genes,riskRegression_point,3.3306690738754696e-16
+GSE50081,coarse,independent_point,1.1102230246251565e-16
+GSE50081,coarse,three_expanded_patient_bootstraps,2.220446049250313e-16
+GSE50081,coarse,riskRegression_point,4.440892098500626e-16
+GSE50081,coarse_genes,independent_point,1.1102230246251565e-16
+GSE50081,coarse_genes,three_expanded_patient_bootstraps,2.220446049250313e-16
+GSE50081,coarse_genes,riskRegression_point,5.551115123125783e-16
+GSE50081,frozen_clinical,independent_point,2.7755575615628914e-17
+GSE50081,frozen_clinical,three_expanded_patient_bootstraps,2.220446049250313e-16
+GSE50081,frozen_clinical,riskRegression_point,2.498001805406602e-16
+GSE50081,frozen_clinical,archived_frozen_AUC_Brier,2.498001805406602e-16
+GSE50081,frozen_genes,independent_point,1.1102230246251565e-16
+GSE50081,frozen_genes,three_expanded_patient_bootstraps,3.3306690738754696e-16
+GSE50081,frozen_genes,riskRegression_point,5.273559366969494e-16
+GSE50081,frozen_genes,archived_frozen_AUC_Brier,5.273559366969494e-16
+GSE30219,tn,independent_point,2.7755575615628914e-17
+GSE30219,tn,three_expanded_patient_bootstraps,1.1102230246251565e-16
+GSE30219,tn,riskRegression_point,3.3306690738754696e-16
+GSE30219,tn_genes,independent_point,1.1102230246251565e-16
+GSE30219,tn_genes,three_expanded_patient_bootstraps,1.1102230246251565e-16
+GSE30219,tn_genes,riskRegression_point,4.440892098500626e-16
+GSE30219,coarse,independent_point,0.0
+GSE30219,coarse,three_expanded_patient_bootstraps,1.1102230246251565e-16
+GSE30219,coarse,riskRegression_point,3.3306690738754696e-16
+GSE30219,coarse_genes,independent_point,0.0
+GSE30219,coarse_genes,three_expanded_patient_bootstraps,1.1102230246251565e-16
+GSE30219,coarse_genes,riskRegression_point,5.551115123125783e-16
+GSE30219,frozen_clinical,independent_point,5.551115123125783e-17
+GSE30219,frozen_clinical,three_expanded_patient_bootstraps,1.1102230246251565e-16
+GSE30219,frozen_clinical,riskRegression_point,3.3306690738754696e-16
+GSE30219,frozen_clinical,archived_frozen_AUC_Brier,0.0
+GSE30219,frozen_genes,independent_point,2.220446049250313e-16
+GSE30219,frozen_genes,three_expanded_patient_bootstraps,1.1102230246251565e-16
+GSE30219,frozen_genes,riskRegression_point,5.551115123125783e-16
+GSE30219,frozen_genes,archived_frozen_AUC_Brier,2.7755575615628914e-17

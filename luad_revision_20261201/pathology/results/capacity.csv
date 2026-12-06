@@ -1,0 +1,4 @@
+cohort,n,k,retained,switched_each_direction,difference_per_100,lower_95,upper_95,n_bootstrap,n_valid,reverse_id_difference_per_100,tn_selected_observed_deaths,tn_selected_early_censored,tn_selected_known_alive,tn_estimated_selected_deaths,tn_tied_at_boundary,tn_tied_excluded,tn_genes_selected_observed_deaths,tn_genes_selected_early_censored,tn_genes_selected_known_alive,tn_genes_estimated_selected_deaths,tn_genes_tied_at_boundary,tn_genes_tied_excluded
+GSE68465 external,165,33,26,7,-0.6734006734006703,-2.606862745098041,2.4242424242424274,2000,2000,-0.6734006734006703,15,3,15,15.22222222222222,2,0,14,3,16,14.111111111111114,1,0
+GSE50081,127,26,20,6,-0.033957477803314706,-2.232630189692195,3.9213986559096408,2000,2000,-0.033957477803314706,9,4,13,10.47464114832536,1,0,9,4,13,10.431515151515148,1,0
+GSE30219,84,17,6,11,2.3809523809523823,-2.3809523809523823,8.333333333333332,2000,2000,2.3809523809523823,7,0,10,7.0,1,0,9,0,8,9.0,1,0

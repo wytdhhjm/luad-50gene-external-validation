@@ -1,0 +1,28 @@
+{
+  "n": 321,
+  "deaths_by_36": 70,
+  "censored_by_36": 190,
+  "observed_beyond_36": 61,
+  "kg_at_36": 0.2679379647467671,
+  "max_ipcw": 3.7322071955914033,
+  "at_risk_12_24_36": [
+    273,
+    206,
+    61
+  ],
+  "valid_draws": 2000,
+  "bootstrap_seed": 720942026,
+  "platform": "GPL15048",
+  "assayed": 442,
+  "measured_panel": 50,
+  "number_of_candidate_probes": 98,
+  "clinical_mean_predicted": 0.2932374999541817,
+  "ridge_mean_predicted": 0.3022140044612841,
+  "sha256": {
+    "GSE72094_series_matrix.txt.gz": "eef6a9704418b745f006f88131a3c041da3dc57d14709fa76812d8cd42b91591",
+    "Homo_sapiens.gene_info.gz": "9e098369b811fe8dfed94e9b834bf1a61862b02da7521cd71eef2b671ef0b173",
+    "coefficients.csv": "ca741280eb121fa3e76eb03d942d30d6d41d633b7393784c56e80f13c1b75e61",
+    "baselines.csv": "16018235f81daeefea6148f59977880e52f55c0fb2ffdf62ff8c09cd7215fcac"
+  },
+  "platform_table_sha256": "c7c2d140469a8a7963484c9c30d870cccf31189b5410ed8c888d5b5ffe70519a"
+}

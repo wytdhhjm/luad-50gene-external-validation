@@ -1,0 +1,33 @@
+{
+  "enrolled": 117,
+  "eligible": 92,
+  "three_year_deaths": 14,
+  "early_censored": 0,
+  "platform_genes": 50,
+  "measured_genes": 50,
+  "genes_with_complete_probe": 48,
+  "genes_with_no_probe": [],
+  "genes_without_complete_probe": [
+    "FKBP6",
+    "IMPG1"
+  ],
+  "complete_eligible_per_gene_maximum": 48,
+  "complete_eligible_patients": 3,
+  "three_year_deaths_in_complete_patients": 1,
+  "subsets": [
+    {
+      "subset": "dataset I",
+      "n": 62,
+      "deaths": 11,
+      "complete": 3,
+      "complete_deaths": 1
+    },
+    {
+      "subset": "dataset II",
+      "n": 30,
+      "deaths": 3,
+      "complete": 0,
+      "complete_deaths": 0
+    }
+  ]
+}

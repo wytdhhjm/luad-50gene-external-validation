@@ -1,0 +1,45 @@
+{
+  "corrected_tcga_patients": 510,
+  "corrected_tcga_genes": 20470,
+  "corrected_tcga_expression_entries": 10439700,
+  "max_absolute_error_from_unrounded_raw": 4.9999866860162e-06,
+  "other_verified_sources": [
+    {
+      "output": "clinical/TCGA-LUAD.csv",
+      "identical_to_archived": true,
+      "sha256_uncompressed": "595543f0776c6ad2bbb3f596d08cb115392d93d44e882f51209118c44404f032"
+    },
+    {
+      "output": "clinical/GSE68465.csv",
+      "identical_to_archived": true,
+      "sha256_uncompressed": "eec11ba74c3eb30fd75b1bd12b938b8ade906a1e9279f3e78223d40e299d6e00"
+    },
+    {
+      "output": "clinical/GSE31210.csv",
+      "identical_to_archived": true,
+      "sha256_uncompressed": "a570b93421d333b7528ecbca1472dd43c0ec0e6b11adf071afb3b2eecc3b2c65"
+    },
+    {
+      "output": "clinical/GSE50081.csv",
+      "identical_to_archived": true,
+      "sha256_uncompressed": "cefecd63caad77f91198cfe96c84f0930a959f882e92f5c3834ad1874f15cbc9"
+    },
+    {
+      "output": "expression/GSE68465.tsv.gz",
+      "identical_to_archived": true,
+      "sha256_uncompressed": "b0846dfa7b546771f9d6bbc40366447bfb35ef30a324dcc8410c6b755af1093d"
+    },
+    {
+      "output": "expression/GSE31210.tsv.gz",
+      "identical_to_archived": true,
+      "sha256_uncompressed": "301625b1a55d46596f9d8b852afed7a753d0814447fa1a6c60370658f1e37403"
+    },
+    {
+      "output": "expression/GSE50081.tsv.gz",
+      "identical_to_archived": true,
+      "sha256_uncompressed": "2427adf464394293e54c84eed9e18db5728c9e0aa8de816a09662e90a94be77f"
+    }
+  ],
+  "corrected_common_genes": 12414,
+  "identical_common_gene_list": true
+}

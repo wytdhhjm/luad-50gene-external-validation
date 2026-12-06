@@ -1,0 +1,7 @@
+cohort,eligible,events_36m,paired_TN,paired_TN_events_36m,recorded_T,recorded_N,recorded_IA_IB_IIA_IIB,recorded_diameter_mm,t_stage_counts,n_stage_counts,substage_counts,edition_counts
+TCGA-LUAD,383,82,377,81,383,377,377,0,1.0: 149 | 2.0: 207 | 3.0: 27,0.0: 298 | 1.0: 79,I: 5 | IA: 131 | IB: 128 | II: 1 | IIA: 52 | IIB: 66,3RD: 3 | 4TH: 3 | 5TH: 23 | 6TH: 117 | 7TH: 227
+GSE68465 external,165,35,165,35,165,165,0,0,1.0: 47 | 2.0: 115 | 3.0: 3,0.0: 122 | 1.0: 43,,
+GSE31210,204,16,0,0,0,0,162,0,,,IA: 109 | IB: 53 | II: 42,
+GSE50081,127,29,127,29,127,127,127,0,1.0: 43 | 2.0: 82 | 3.0: 2,0.0: 94 | 1.0: 33,IA: 36 | IB: 56 | IIA: 7 | IIB: 28,
+GSE37745,89,33,0,0,0,0,89,0,,,IA: 28 | IB: 42 | IIA: 5 | IIB: 14,
+GSE30219,84,25,84,25,84,84,0,0,1.0: 71 | 2.0: 12 | 3.0: 1,0.0: 82 | 1.0: 2,,

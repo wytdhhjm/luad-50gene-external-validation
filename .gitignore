@@ -1,0 +1,17 @@
+# Newly generated data, local caches, predictions and credentials remain untracked.
+*
+!*/
+!*.py
+!*.R
+!*.md
+!.gitattributes
+!.gitignore
+!CITATION.cff
+!requirements.txt
+!MANIFEST.sha256
+__pycache__/
+.venv/
+raw-run/
+.env*
+.Rhistory
+.RData

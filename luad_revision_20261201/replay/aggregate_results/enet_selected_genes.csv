@@ -1,0 +1,22 @@
+"model","gene","coefficient"
+"clinical + elastic net, lambda.min","DAAM2",-0.0328966348630106
+"clinical + elastic net, lambda.min","ERO1A",0.0571896292890203
+"clinical + elastic net, lambda.min","FKBP6",-0.0201438168914988
+"clinical + elastic net, lambda.min","IRX5",-0.0310266535508138
+"clinical + elastic net, lambda.min","KREMEN2",0.00702322004723805
+"clinical + elastic net, lambda.min","LMAN1",0.00186880347263715
+"clinical + elastic net, lambda.min","MAPK1IP1L",0.00488479170321645
+"clinical + elastic net, lambda.min","MYOZ1",-0.00789485392481416
+"clinical + elastic net, lambda.min","PDGFB",0.045215314255174
+"clinical + elastic net, lambda.min","PKP2",0.00186515536920111
+"clinical + elastic net, lambda.min","TFAP2A",0.0558104859280247
+"clinical + elastic net, lambda.1se",NA,NA
+"elastic net only, lambda.min","DAAM2",-0.0266933359441013
+"elastic net only, lambda.min","ERO1A",0.106040755504607
+"elastic net only, lambda.min","FKBP6",-0.00410840640318503
+"elastic net only, lambda.min","IRX5",-0.00683923564005018
+"elastic net only, lambda.min","LYPD3",0.0127762209142184
+"elastic net only, lambda.min","MYOZ1",-0.0214499751350275
+"elastic net only, lambda.min","PDGFB",0.0395982078156909
+"elastic net only, lambda.min","TFAP2A",0.00416056029560917
+"elastic net only, lambda.min","USP4",-0.0124937954230299

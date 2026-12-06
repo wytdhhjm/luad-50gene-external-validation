@@ -1,0 +1,737 @@
+"cohort","variable","label","threshold","net_benefit"
+"TCGA-LUAD","all","Treat All",0.05,0.273208390897425
+"TCGA-LUAD","all","Treat All",0.06,0.265476565268674
+"TCGA-LUAD","all","Treat All",0.07,0.25757846381995
+"TCGA-LUAD","all","Treat All",0.08,0.249508664513646
+"TCGA-LUAD","all","Treat All",0.09,0.241261506980829
+"TCGA-LUAD","all","Treat All",0.1,0.232831079280616
+"TCGA-LUAD","all","Treat All",0.11,0.224211203766915
+"TCGA-LUAD","all","Treat All",0.12,0.215395421991539
+"TCGA-LUAD","all","Treat All",0.13,0.206376978566154
+"TCGA-LUAD","all","Treat All",0.14,0.197148803898319
+"TCGA-LUAD","all","Treat All",0.15,0.187703495708887
+"TCGA-LUAD","all","Treat All",0.16,0.178033299229231
+"TCGA-LUAD","all","Treat All",0.17,0.168130085966933
+"TCGA-LUAD","all","Treat All",0.18,0.157985330917749
+"TCGA-LUAD","all","Treat All",0.19,0.147590088089573
+"TCGA-LUAD","all","Treat All",0.2,0.136934964190692
+"TCGA-LUAD","all","Treat All",0.21,0.126010090319689
+"TCGA-LUAD","all","Treat All",0.22,0.114805091477633
+"TCGA-LUAD","all","Treat All",0.23,0.103309053704616
+"TCGA-LUAD","all","Treat All",0.24,0.0915104886217815
+"TCGA-LUAD","all","Treat All",0.25,0.0793972951367386
+"TCGA-LUAD","all","Treat All",0.26,0.0669567180439918
+"TCGA-LUAD","all","Treat All",0.27,0.0541753032226767
+"TCGA-LUAD","all","Treat All",0.28,0.0410388491007693
+"TCGA-LUAD","all","Treat All",0.29,0.0275323540176816
+"TCGA-LUAD","all","Treat All",0.3,0.0136399590750771
+"TCGA-LUAD","all","Treat All",0.31,-0.000655113981805899
+"TCGA-LUAD","all","Treat All",0.32,-0.0153706303638912
+"TCGA-LUAD","all","Treat All",0.33,-0.0305254158917105
+"TCGA-LUAD","all","Treat All",0.34,-0.0461394373446151
+"TCGA-LUAD","all","Treat All",0.35,-0.0622338902268401
+"TCGA-LUAD","all","Treat All",0.36,-0.0788312947616344
+"TCGA-LUAD","all","Treat All",0.37,-0.0959556010276921
+"TCGA-LUAD","all","Treat All",0.38,-0.113632304270074
+"TCGA-LUAD","all","Treat All",0.39,-0.13188857155319
+"TCGA-LUAD","all","Treat All",0.4,-0.150753381079077
+"TCGA-LUAD","all","Treat All",0.41,-0.170257675673637
+"TCGA-LUAD","all","Treat All",0.42,-0.190434532150769
+"TCGA-LUAD","all","Treat All",0.43,-0.211319348504291
+"TCGA-LUAD","all","Treat All",0.44,-0.232950051156154
+"TCGA-LUAD","all","Treat All",0.45,-0.255367324813538
+"TCGA-LUAD","all","Treat All",0.46,-0.278614867865641
+"TCGA-LUAD","all","Treat All",0.47,-0.302739676693294
+"TCGA-LUAD","all","Treat All",0.48,-0.32779236278355
+"TCGA-LUAD","all","Treat All",0.49,-0.353827507151855
+"TCGA-LUAD","all","Treat All",0.5,-0.380904057294892
+"TCGA-LUAD","none","Treat None",0.05,0
+"TCGA-LUAD","none","Treat None",0.06,0
+"TCGA-LUAD","none","Treat None",0.07,0
+"TCGA-LUAD","none","Treat None",0.08,0
+"TCGA-LUAD","none","Treat None",0.09,0
+"TCGA-LUAD","none","Treat None",0.1,0
+"TCGA-LUAD","none","Treat None",0.11,0
+"TCGA-LUAD","none","Treat None",0.12,0
+"TCGA-LUAD","none","Treat None",0.13,0
+"TCGA-LUAD","none","Treat None",0.14,0
+"TCGA-LUAD","none","Treat None",0.15,0
+"TCGA-LUAD","none","Treat None",0.16,0
+"TCGA-LUAD","none","Treat None",0.17,0
+"TCGA-LUAD","none","Treat None",0.18,0
+"TCGA-LUAD","none","Treat None",0.19,0
+"TCGA-LUAD","none","Treat None",0.2,0
+"TCGA-LUAD","none","Treat None",0.21,0
+"TCGA-LUAD","none","Treat None",0.22,0
+"TCGA-LUAD","none","Treat None",0.23,0
+"TCGA-LUAD","none","Treat None",0.24,0
+"TCGA-LUAD","none","Treat None",0.25,0
+"TCGA-LUAD","none","Treat None",0.26,0
+"TCGA-LUAD","none","Treat None",0.27,0
+"TCGA-LUAD","none","Treat None",0.28,0
+"TCGA-LUAD","none","Treat None",0.29,0
+"TCGA-LUAD","none","Treat None",0.3,0
+"TCGA-LUAD","none","Treat None",0.31,0
+"TCGA-LUAD","none","Treat None",0.32,0
+"TCGA-LUAD","none","Treat None",0.33,0
+"TCGA-LUAD","none","Treat None",0.34,0
+"TCGA-LUAD","none","Treat None",0.35,0
+"TCGA-LUAD","none","Treat None",0.36,0
+"TCGA-LUAD","none","Treat None",0.37,0
+"TCGA-LUAD","none","Treat None",0.38,0
+"TCGA-LUAD","none","Treat None",0.39,0
+"TCGA-LUAD","none","Treat None",0.4,0
+"TCGA-LUAD","none","Treat None",0.41,0
+"TCGA-LUAD","none","Treat None",0.42,0
+"TCGA-LUAD","none","Treat None",0.43,0
+"TCGA-LUAD","none","Treat None",0.44,0
+"TCGA-LUAD","none","Treat None",0.45,0
+"TCGA-LUAD","none","Treat None",0.46,0
+"TCGA-LUAD","none","Treat None",0.47,0
+"TCGA-LUAD","none","Treat None",0.48,0
+"TCGA-LUAD","none","Treat None",0.49,0
+"TCGA-LUAD","none","Treat None",0.5,0
+"TCGA-LUAD","clinical","clinical",0.05,0.273208390897425
+"TCGA-LUAD","clinical","clinical",0.06,0.265476565268674
+"TCGA-LUAD","clinical","clinical",0.07,0.25757846381995
+"TCGA-LUAD","clinical","clinical",0.08,0.249508664513646
+"TCGA-LUAD","clinical","clinical",0.09,0.241261506980829
+"TCGA-LUAD","clinical","clinical",0.1,0.232831079280616
+"TCGA-LUAD","clinical","clinical",0.11,0.224211203766915
+"TCGA-LUAD","clinical","clinical",0.12,0.215395421991539
+"TCGA-LUAD","clinical","clinical",0.13,0.206376978566154
+"TCGA-LUAD","clinical","clinical",0.14,0.197148803898319
+"TCGA-LUAD","clinical","clinical",0.15,0.18938536946878
+"TCGA-LUAD","clinical","clinical",0.16,0.179790553546088
+"TCGA-LUAD","clinical","clinical",0.17,0.173347346868144
+"TCGA-LUAD","clinical","clinical",0.18,0.165322258367431
+"TCGA-LUAD","clinical","clinical",0.19,0.156303509027662
+"TCGA-LUAD","clinical","clinical",0.2,0.129383236847316
+"TCGA-LUAD","clinical","clinical",0.21,0.116214868869153
+"TCGA-LUAD","clinical","clinical",0.22,0.102544730508528
+"TCGA-LUAD","clinical","clinical",0.23,0.0826164251806847
+"TCGA-LUAD","clinical","clinical",0.24,0.0721132881930435
+"TCGA-LUAD","clinical","clinical",0.25,0.0790220407295807
+"TCGA-LUAD","clinical","clinical",0.26,0.0870711738518109
+"TCGA-LUAD","clinical","clinical",0.27,0.0769551722569513
+"TCGA-LUAD","clinical","clinical",0.28,0.0795871192180393
+"TCGA-LUAD","clinical","clinical",0.29,0.0796981333756813
+"TCGA-LUAD","clinical","clinical",0.3,0.0778374236866302
+"TCGA-LUAD","clinical","clinical",0.31,0.0713751207885585
+"TCGA-LUAD","clinical","clinical",0.32,0.069959936916205
+"TCGA-LUAD","clinical","clinical",0.33,0.0633460428372501
+"TCGA-LUAD","clinical","clinical",0.34,0.0561693275777584
+"TCGA-LUAD","clinical","clinical",0.35,0.052962488109328
+"TCGA-LUAD","clinical","clinical",0.36,0.0500287275266566
+"TCGA-LUAD","clinical","clinical",0.37,0.0477590080764491
+"TCGA-LUAD","clinical","clinical",0.38,0.0379314915892281
+"TCGA-LUAD","clinical","clinical",0.39,0.0373770316612103
+"TCGA-LUAD","clinical","clinical",0.4,0.0325940355927091
+"TCGA-LUAD","clinical","clinical",0.41,0.0264653705732944
+"TCGA-LUAD","clinical","clinical",0.42,0.0228520356339922
+"TCGA-LUAD","clinical","clinical",0.43,0.0156792982802698
+"TCGA-LUAD","clinical","clinical",0.44,0.0292566207751635
+"TCGA-LUAD","clinical","clinical",0.45,0.0239573204682401
+"TCGA-LUAD","clinical","clinical",0.46,0.0193516404746153
+"TCGA-LUAD","clinical","clinical",0.47,0.012431264097779
+"TCGA-LUAD","clinical","clinical",0.48,0.00697413135188107
+"TCGA-LUAD","clinical","clinical",0.49,0.0103201960816225
+"TCGA-LUAD","clinical","clinical",0.5,0.00844342729815964
+"TCGA-LUAD","shedden_combined","shedden_combined",0.05,0.273208390897425
+"TCGA-LUAD","shedden_combined","shedden_combined",0.06,0.265476565268674
+"TCGA-LUAD","shedden_combined","shedden_combined",0.07,0.25757846381995
+"TCGA-LUAD","shedden_combined","shedden_combined",0.08,0.249508664513646
+"TCGA-LUAD","shedden_combined","shedden_combined",0.09,0.241261506980829
+"TCGA-LUAD","shedden_combined","shedden_combined",0.1,0.233739946703948
+"TCGA-LUAD","shedden_combined","shedden_combined",0.11,0.224912392837352
+"TCGA-LUAD","shedden_combined","shedden_combined",0.12,0.214255930173354
+"TCGA-LUAD","shedden_combined","shedden_combined",0.13,0.210608084558579
+"TCGA-LUAD","shedden_combined","shedden_combined",0.14,0.202882137520334
+"TCGA-LUAD","shedden_combined","shedden_combined",0.15,0.184393758095768
+"TCGA-LUAD","shedden_combined","shedden_combined",0.16,0.179440927680519
+"TCGA-LUAD","shedden_combined","shedden_combined",0.17,0.176190059163217
+"TCGA-LUAD","shedden_combined","shedden_combined",0.18,0.16559916465598
+"TCGA-LUAD","shedden_combined","shedden_combined",0.19,0.157457593528653
+"TCGA-LUAD","shedden_combined","shedden_combined",0.2,0.146288249389837
+"TCGA-LUAD","shedden_combined","shedden_combined",0.21,0.13798408878132
+"TCGA-LUAD","shedden_combined","shedden_combined",0.22,0.1277429321769
+"TCGA-LUAD","shedden_combined","shedden_combined",0.23,0.119162843443795
+"TCGA-LUAD","shedden_combined","shedden_combined",0.24,0.109269461159833
+"TCGA-LUAD","shedden_combined","shedden_combined",0.25,0.103935150739548
+"TCGA-LUAD","shedden_combined","shedden_combined",0.26,0.0854481121716501
+"TCGA-LUAD","shedden_combined","shedden_combined",0.27,0.0757777067444596
+"TCGA-LUAD","shedden_combined","shedden_combined",0.28,0.07529570986376
+"TCGA-LUAD","shedden_combined","shedden_combined",0.29,0.083424697768018
+"TCGA-LUAD","shedden_combined","shedden_combined",0.3,0.0810340195950386
+"TCGA-LUAD","shedden_combined","shedden_combined",0.31,0.0678272804690817
+"TCGA-LUAD","shedden_combined","shedden_combined",0.32,0.0666766392685723
+"TCGA-LUAD","shedden_combined","shedden_combined",0.33,0.0622725939484157
+"TCGA-LUAD","shedden_combined","shedden_combined",0.34,0.0592862846963886
+"TCGA-LUAD","shedden_combined","shedden_combined",0.35,0.0634139822911158
+"TCGA-LUAD","shedden_combined","shedden_combined",0.36,0.067460202859075
+"TCGA-LUAD","shedden_combined","shedden_combined",0.37,0.0721745102172768
+"TCGA-LUAD","shedden_combined","shedden_combined",0.38,0.0714853590986387
+"TCGA-LUAD","shedden_combined","shedden_combined",0.39,0.0705930197859755
+"TCGA-LUAD","shedden_combined","shedden_combined",0.4,0.0585331363323745
+"TCGA-LUAD","shedden_combined","shedden_combined",0.41,0.0577355993562313
+"TCGA-LUAD","shedden_combined","shedden_combined",0.42,0.0533820625631589
+"TCGA-LUAD","shedden_combined","shedden_combined",0.43,0.0516034224968182
+"TCGA-LUAD","shedden_combined","shedden_combined",0.44,0.0451415738123003
+"TCGA-LUAD","shedden_combined","shedden_combined",0.45,0.0332555223083797
+"TCGA-LUAD","shedden_combined","shedden_combined",0.46,0.0302891987732684
+"TCGA-LUAD","shedden_combined","shedden_combined",0.47,0.0300107522799967
+"TCGA-LUAD","shedden_combined","shedden_combined",0.48,0.0320965468393528
+"TCGA-LUAD","shedden_combined","shedden_combined",0.49,0.0293943389640971
+"TCGA-LUAD","shedden_combined","shedden_combined",0.5,0.0274234790070866
+"GSE68465 external","all","Treat All",0.05,0.175704794615001
+"GSE68465 external","all","Treat All",0.06,0.166935696685373
+"GSE68465 external","all","Treat All",0.07,0.157978016004571
+"GSE68465 external","all","Treat All",0.08,0.148825603135056
+"GSE68465 external","all","Treat All",0.09,0.139472038334342
+"GSE68465 external","all","Treat All",0.1,0.129910616538057
+"GSE68465 external","all","Treat All",0.11,0.120134331330619
+"GSE68465 external","all","Treat All",0.12,0.110135857823013
+"GSE68465 external","all","Treat All",0.13,0.0999075343497139
+"GSE68465 external","all","Treat All",0.14,0.089441342888664
+"GSE68465 external","all","Treat All",0.15,0.0787288880991189
+"GSE68465 external","all","Treat All",0.16,0.0677613748622037
+"GSE68465 external","all","Treat All",0.17,0.0565295841978929
+"GSE68465 external","all","Treat All",0.18,0.0450238474198184
+"GSE68465 external","all","Treat All",0.19,0.0332340183756186
+"GSE68465 external","all","Treat All",0.2,0.0211494436053138
+"GSE68465 external","all","Treat All",0.21,0.00875893023322918
+"GSE68465 external","all","Treat All",0.22,-0.00394928860993457
+"GSE68465 external","all","Treat All",0.23,-0.0169875910594142
+"GSE68465 external","all","Treat All",0.24,-0.0303690067312486
+"GSE68465 external","all","Treat All",0.25,-0.0441072601543319
+"GSE68465 external","all","Treat All",0.26,-0.0582168177239851
+"GSE68465 external","all","Treat All",0.27,-0.0727129385147246
+"GSE68465 external","all","Treat All",0.28,-0.0876117293274291
+"GSE68465 external","all","Treat All",0.29,-0.102930204388379
+"GSE68465 external","all","Treat All",0.3,-0.118686350165356
+"GSE68465 external","all","Treat All",0.31,-0.134899195819926
+"GSE68465 external","all","Treat All",0.32,-0.151588889876101
+"GSE68465 external","all","Treat All",0.33,-0.168776783754849
+"GSE68465 external","all","Treat All",0.34,-0.18648552290265
+"GSE68465 external","all","Treat All",0.35,-0.204739146331921
+"GSE68465 external","all","Treat All",0.36,-0.223563195493358
+"GSE68465 external","all","Treat All",0.37,-0.242984833517062
+"GSE68465 external","all","Treat All",0.38,-0.263032975993143
+"GSE68465 external","all","Treat All",0.39,-0.283738434615982
+"GSE68465 external","all","Treat All",0.4,-0.305134075192915
+"GSE68465 external","all","Treat All",0.41,-0.327254991721608
+"GSE68465 external","all","Treat All",0.42,-0.350138698475429
+"GSE68465 external","all","Treat All",0.43,-0.373825342308331
+"GSE68465 external","all","Treat All",0.44,-0.398357937706694
+"GSE68465 external","all","Treat All",0.45,-0.42378262748318
+"GSE68465 external","all","Treat All",0.46,-0.450148972436572
+"GSE68465 external","all","Treat All",0.47,-0.4775102738033
+"GSE68465 external","all","Treat All",0.48,-0.505923932914902
+"GSE68465 external","all","Treat All",0.49,-0.535451853168135
+"GSE68465 external","all","Treat All",0.5,-0.566160890231498
+"GSE68465 external","none","Treat None",0.05,0
+"GSE68465 external","none","Treat None",0.06,0
+"GSE68465 external","none","Treat None",0.07,0
+"GSE68465 external","none","Treat None",0.08,0
+"GSE68465 external","none","Treat None",0.09,0
+"GSE68465 external","none","Treat None",0.1,0
+"GSE68465 external","none","Treat None",0.11,0
+"GSE68465 external","none","Treat None",0.12,0
+"GSE68465 external","none","Treat None",0.13,0
+"GSE68465 external","none","Treat None",0.14,0
+"GSE68465 external","none","Treat None",0.15,0
+"GSE68465 external","none","Treat None",0.16,0
+"GSE68465 external","none","Treat None",0.17,0
+"GSE68465 external","none","Treat None",0.18,0
+"GSE68465 external","none","Treat None",0.19,0
+"GSE68465 external","none","Treat None",0.2,0
+"GSE68465 external","none","Treat None",0.21,0
+"GSE68465 external","none","Treat None",0.22,0
+"GSE68465 external","none","Treat None",0.23,0
+"GSE68465 external","none","Treat None",0.24,0
+"GSE68465 external","none","Treat None",0.25,0
+"GSE68465 external","none","Treat None",0.26,0
+"GSE68465 external","none","Treat None",0.27,0
+"GSE68465 external","none","Treat None",0.28,0
+"GSE68465 external","none","Treat None",0.29,0
+"GSE68465 external","none","Treat None",0.3,0
+"GSE68465 external","none","Treat None",0.31,0
+"GSE68465 external","none","Treat None",0.32,0
+"GSE68465 external","none","Treat None",0.33,0
+"GSE68465 external","none","Treat None",0.34,0
+"GSE68465 external","none","Treat None",0.35,0
+"GSE68465 external","none","Treat None",0.36,0
+"GSE68465 external","none","Treat None",0.37,0
+"GSE68465 external","none","Treat None",0.38,0
+"GSE68465 external","none","Treat None",0.39,0
+"GSE68465 external","none","Treat None",0.4,0
+"GSE68465 external","none","Treat None",0.41,0
+"GSE68465 external","none","Treat None",0.42,0
+"GSE68465 external","none","Treat None",0.43,0
+"GSE68465 external","none","Treat None",0.44,0
+"GSE68465 external","none","Treat None",0.45,0
+"GSE68465 external","none","Treat None",0.46,0
+"GSE68465 external","none","Treat None",0.47,0
+"GSE68465 external","none","Treat None",0.48,0
+"GSE68465 external","none","Treat None",0.49,0
+"GSE68465 external","none","Treat None",0.5,0
+"GSE68465 external","clinical","clinical",0.05,0.175704794615001
+"GSE68465 external","clinical","clinical",0.06,0.166935696685373
+"GSE68465 external","clinical","clinical",0.07,0.157978016004571
+"GSE68465 external","clinical","clinical",0.08,0.148825603135056
+"GSE68465 external","clinical","clinical",0.09,0.139472038334342
+"GSE68465 external","clinical","clinical",0.1,0.129910616538057
+"GSE68465 external","clinical","clinical",0.11,0.120134331330619
+"GSE68465 external","clinical","clinical",0.12,0.110135857823013
+"GSE68465 external","clinical","clinical",0.13,0.0999075343497139
+"GSE68465 external","clinical","clinical",0.14,0.0904700955443365
+"GSE68465 external","clinical","clinical",0.15,0.0842964027439309
+"GSE68465 external","clinical","clinical",0.16,0.0761587373620266
+"GSE68465 external","clinical","clinical",0.17,0.0635496632881763
+"GSE68465 external","clinical","clinical",0.18,0.0612727525393189
+"GSE68465 external","clinical","clinical",0.19,0.0552410612220502
+"GSE68465 external","clinical","clinical",0.2,0.046272122404226
+"GSE68465 external","clinical","clinical",0.21,0.0425500802942179
+"GSE68465 external","clinical","clinical",0.22,0.0523900387465711
+"GSE68465 external","clinical","clinical",0.23,0.0576942902399932
+"GSE68465 external","clinical","clinical",0.24,0.0582972106813056
+"GSE68465 external","clinical","clinical",0.25,0.0537063064023848
+"GSE68465 external","clinical","clinical",0.26,0.0622671919205939
+"GSE68465 external","clinical","clinical",0.27,0.0516845612736024
+"GSE68465 external","clinical","clinical",0.28,0.0533549783549783
+"GSE68465 external","clinical","clinical",0.29,0.0498512729692914
+"GSE68465 external","clinical","clinical",0.3,0.0465807500290259
+"GSE68465 external","clinical","clinical",0.31,0.0432154293223758
+"GSE68465 external","clinical","clinical",0.32,0.039751128594942
+"GSE68465 external","clinical","clinical",0.33,0.0361834159054951
+"GSE68465 external","clinical","clinical",0.34,0.0325075907103075
+"GSE68465 external","clinical","clinical",0.35,0.0287186632014218
+"GSE68465 external","clinical","clinical",0.36,0.0248113317078834
+"GSE68465 external","clinical","clinical",0.37,0.0207799579447089
+"GSE68465 external","clinical","clinical",0.38,0.0143383498222208
+"GSE68465 external","clinical","clinical",0.39,0.0120409644999809
+"GSE68465 external","clinical","clinical",0.4,0.0205031683292553
+"GSE68465 external","clinical","clinical",0.41,0.0191117238396454
+"GSE68465 external","clinical","clinical",0.42,0.0157839740416873
+"GSE68465 external","clinical","clinical",0.43,0.00920314253647586
+"GSE68465 external","clinical","clinical",0.44,0.00579605579605579
+"GSE68465 external","clinical","clinical",0.45,0.0122589531680442
+"GSE68465 external","clinical","clinical",0.46,0.00294612794612796
+"GSE68465 external","clinical","clinical",0.47,0.0158596120860272
+"GSE68465 external","clinical","clinical",0.48,0.0228438228438228
+"GSE68465 external","clinical","clinical",0.49,0.0438502673796792
+"GSE68465 external","clinical","clinical",0.5,0.0424242424242424
+"GSE68465 external","shedden_combined","shedden_combined",0.05,0.175704794615001
+"GSE68465 external","shedden_combined","shedden_combined",0.06,0.166935696685373
+"GSE68465 external","shedden_combined","shedden_combined",0.07,0.157978016004571
+"GSE68465 external","shedden_combined","shedden_combined",0.08,0.148825603135056
+"GSE68465 external","shedden_combined","shedden_combined",0.09,0.139472038334342
+"GSE68465 external","shedden_combined","shedden_combined",0.1,0.130624286584117
+"GSE68465 external","shedden_combined","shedden_combined",0.11,0.122461859093217
+"GSE68465 external","shedden_combined","shedden_combined",0.12,0.117674737099809
+"GSE68465 external","shedden_combined","shedden_combined",0.13,0.112957129325247
+"GSE68465 external","shedden_combined","shedden_combined",0.14,0.113712338296363
+"GSE68465 external","shedden_combined","shedden_combined",0.15,0.110663467763834
+"GSE68465 external","shedden_combined","shedden_combined",0.16,0.102605900594969
+"GSE68465 external","shedden_combined","shedden_combined",0.17,0.103568467362843
+"GSE68465 external","shedden_combined","shedden_combined",0.18,0.0953506388860095
+"GSE68465 external","shedden_combined","shedden_combined",0.19,0.082628063602181
+"GSE68465 external","shedden_combined","shedden_combined",0.2,0.0764587477570742
+"GSE68465 external","shedden_combined","shedden_combined",0.21,0.0830155444198541
+"GSE68465 external","shedden_combined","shedden_combined",0.22,0.0867721331867537
+"GSE68465 external","shedden_combined","shedden_combined",0.23,0.0866065113024697
+"GSE68465 external","shedden_combined","shedden_combined",0.24,0.0869448848143711
+"GSE68465 external","shedden_combined","shedden_combined",0.25,0.0785338495466797
+"GSE68465 external","shedden_combined","shedden_combined",0.26,0.0811909785743221
+"GSE68465 external","shedden_combined","shedden_combined",0.27,0.0746562280003225
+"GSE68465 external","shedden_combined","shedden_combined",0.28,0.0604733991610274
+"GSE68465 external","shedden_combined","shedden_combined",0.29,0.0634785345194139
+"GSE68465 external","shedden_combined","shedden_combined",0.3,0.0698626723643183
+"GSE68465 external","shedden_combined","shedden_combined",0.31,0.0686382699854541
+"GSE68465 external","shedden_combined","shedden_combined",0.32,0.0728034428914195
+"GSE68465 external","shedden_combined","shedden_combined",0.33,0.0637921503593144
+"GSE68465 external","shedden_combined","shedden_combined",0.34,0.0602591572288541
+"GSE68465 external","shedden_combined","shedden_combined",0.35,0.0566174566174565
+"GSE68465 external","shedden_combined","shedden_combined",0.36,0.0375000000000001
+"GSE68465 external","shedden_combined","shedden_combined",0.37,0.037389770723104
+"GSE68465 external","shedden_combined","shedden_combined",0.38,0.0336917562724014
+"GSE68465 external","shedden_combined","shedden_combined",0.39,0.0356728881319046
+"GSE68465 external","shedden_combined","shedden_combined",0.4,0.0334455667789
+"GSE68465 external","shedden_combined","shedden_combined",0.41,0.0266563944530046
+"GSE68465 external","shedden_combined","shedden_combined",0.42,0.0220828979449669
+"GSE68465 external","shedden_combined","shedden_combined",0.43,0.0131135920609605
+"GSE68465 external","shedden_combined","shedden_combined",0.44,0.0198468198468199
+"GSE68465 external","shedden_combined","shedden_combined",0.45,0.0110616656071202
+"GSE68465 external","shedden_combined","shedden_combined",0.46,0.0275096645467016
+"GSE68465 external","shedden_combined","shedden_combined",0.47,0.0256273426084747
+"GSE68465 external","shedden_combined","shedden_combined",0.48,0.0233682983682984
+"GSE68465 external","shedden_combined","shedden_combined",0.49,0.0215686274509804
+"GSE68465 external","shedden_combined","shedden_combined",0.5,0.0196969696969697
+"GSE31210","all","Treat All",0.05,0.0317507181800646
+"GSE31210","all","Treat All",0.06,0.0214501939053844
+"GSE31210","all","Treat All",0.07,0.0109281529796358
+"GSE31210","all","Treat All",0.08,0.000177372033762321
+"GSE31210","all","Treat All",0.09,-0.0108096898120205
+"GSE31210","all","Treat All",0.1,-0.0220409085877096
+"GSE31210","all","Treat All",0.11,-0.0335245143021783
+"GSE31210","all","Treat All",0.12,-0.0452691110556121
+"GSE31210","all","Treat All",0.13,-0.05728369853901
+"GSE31210","all","Treat All",0.14,-0.0695776950336496
+"GSE31210","all","Treat All",0.15,-0.0821609620340455
+"GSE31210","all","Treat All",0.16,-0.0950438306296889
+"GSE31210","all","Treat All",0.17,-0.108237129793902
+"GSE31210","all","Treat All",0.18,-0.121752216742608
+"GSE31210","all","Treat All",0.19,-0.1356010095419
+"GSE31210","all","Treat All",0.2,-0.149796022161173
+"GSE31210","all","Treat All",0.21,-0.16435040218853
+"GSE31210","all","Treat All",0.22,-0.179277971447357
+"GSE31210","all","Treat All",0.23,-0.194593269777842
+"GSE31210","all","Treat All",0.24,-0.210311602274919
+"GSE31210","all","Treat All",0.25,-0.226449090305252
+"GSE31210","all","Treat All",0.26,-0.243022726660728
+"GSE31210","all","Treat All",0.27,-0.260050435245122
+"GSE31210","all","Treat All",0.28,-0.277551135734637
+"GSE31210","all","Treat All",0.29,-0.295544813702731
+"GSE31210","all","Treat All",0.3,-0.314052596755627
+"GSE31210","all","Treat All",0.31,-0.333096837288317
+"GSE31210","all","Treat All",0.32,-0.352701202542557
+"GSE31210","all","Treat All",0.33,-0.372890772729759
+"GSE31210","all","Treat All",0.34,-0.393692148074149
+"GSE31210","all","Treat All",0.35,-0.415133565736829
+"GSE31210","all","Treat All",0.36,-0.437245027701467
+"GSE31210","all","Treat All",0.37,-0.460058440839585
+"GSE31210","all","Treat All",0.38,-0.483607770530546
+"GSE31210","all","Treat All",0.39,-0.507929209391703
+"GSE31210","all","Treat All",0.4,-0.533061362881564
+"GSE31210","all","Treat All",0.41,-0.559045453777862
+"GSE31210","all","Treat All",0.42,-0.585925547808515
+"GSE31210","all","Treat All",0.43,-0.613748803033226
+"GSE31210","all","Treat All",0.44,-0.642565745944533
+"GSE31210","all","Treat All",0.45,-0.672430577688979
+"GSE31210","all","Treat All",0.46,-0.703401514312849
+"GSE31210","all","Treat All",0.47,-0.735541165526299
+"GSE31210","all","Treat All",0.48,-0.768916957171036
+"GSE31210","all","Treat All",0.49,-0.803601603390076
+"GSE31210","all","Treat All",0.5,-0.839673635457877
+"GSE31210","none","Treat None",0.05,0
+"GSE31210","none","Treat None",0.06,0
+"GSE31210","none","Treat None",0.07,0
+"GSE31210","none","Treat None",0.08,0
+"GSE31210","none","Treat None",0.09,0
+"GSE31210","none","Treat None",0.1,0
+"GSE31210","none","Treat None",0.11,0
+"GSE31210","none","Treat None",0.12,0
+"GSE31210","none","Treat None",0.13,0
+"GSE31210","none","Treat None",0.14,0
+"GSE31210","none","Treat None",0.15,0
+"GSE31210","none","Treat None",0.16,0
+"GSE31210","none","Treat None",0.17,0
+"GSE31210","none","Treat None",0.18,0
+"GSE31210","none","Treat None",0.19,0
+"GSE31210","none","Treat None",0.2,0
+"GSE31210","none","Treat None",0.21,0
+"GSE31210","none","Treat None",0.22,0
+"GSE31210","none","Treat None",0.23,0
+"GSE31210","none","Treat None",0.24,0
+"GSE31210","none","Treat None",0.25,0
+"GSE31210","none","Treat None",0.26,0
+"GSE31210","none","Treat None",0.27,0
+"GSE31210","none","Treat None",0.28,0
+"GSE31210","none","Treat None",0.29,0
+"GSE31210","none","Treat None",0.3,0
+"GSE31210","none","Treat None",0.31,0
+"GSE31210","none","Treat None",0.32,0
+"GSE31210","none","Treat None",0.33,0
+"GSE31210","none","Treat None",0.34,0
+"GSE31210","none","Treat None",0.35,0
+"GSE31210","none","Treat None",0.36,0
+"GSE31210","none","Treat None",0.37,0
+"GSE31210","none","Treat None",0.38,0
+"GSE31210","none","Treat None",0.39,0
+"GSE31210","none","Treat None",0.4,0
+"GSE31210","none","Treat None",0.41,0
+"GSE31210","none","Treat None",0.42,0
+"GSE31210","none","Treat None",0.43,0
+"GSE31210","none","Treat None",0.44,0
+"GSE31210","none","Treat None",0.45,0
+"GSE31210","none","Treat None",0.46,0
+"GSE31210","none","Treat None",0.47,0
+"GSE31210","none","Treat None",0.48,0
+"GSE31210","none","Treat None",0.49,0
+"GSE31210","none","Treat None",0.5,0
+"GSE31210","clinical","clinical",0.05,0.0317507181800646
+"GSE31210","clinical","clinical",0.06,0.0214501939053844
+"GSE31210","clinical","clinical",0.07,0.0109281529796358
+"GSE31210","clinical","clinical",0.08,0.000177372033762321
+"GSE31210","clinical","clinical",0.09,-0.0108096898120205
+"GSE31210","clinical","clinical",0.1,-0.0220409085877096
+"GSE31210","clinical","clinical",0.11,-0.0335245143021783
+"GSE31210","clinical","clinical",0.12,-0.0452691110556121
+"GSE31210","clinical","clinical",0.13,-0.05728369853901
+"GSE31210","clinical","clinical",0.14,-0.0687685141486951
+"GSE31210","clinical","clinical",0.15,-0.0866325367517979
+"GSE31210","clinical","clinical",0.16,-0.0947369836489264
+"GSE31210","clinical","clinical",0.17,-0.104471625485789
+"GSE31210","clinical","clinical",0.18,-0.10212408054675
+"GSE31210","clinical","clinical",0.19,-0.0956642028349253
+"GSE31210","clinical","clinical",0.2,-0.0797241232782466
+"GSE31210","clinical","clinical",0.21,-0.0516738769610087
+"GSE31210","clinical","clinical",0.22,-0.0324970874900961
+"GSE31210","clinical","clinical",0.23,-0.0324759637101242
+"GSE31210","clinical","clinical",0.24,-0.0211779876360603
+"GSE31210","clinical","clinical",0.25,-0.0137460578637049
+"GSE31210","clinical","clinical",0.26,-0.00715872492415919
+"GSE31210","clinical","clinical",0.27,-0.00488803563847107
+"GSE31210","clinical","clinical",0.28,-0.00601264470929985
+"GSE31210","clinical","clinical",0.29,-0.0070286904701098
+"GSE31210","clinical","clinical",0.3,-0.0100702768045567
+"GSE31210","clinical","clinical",0.31,-0.0132000250617413
+"GSE31210","clinical","clinical",0.32,-0.0143504156226385
+"GSE31210","clinical","clinical",0.33,-0.0175643082760639
+"GSE31210","clinical","clinical",0.34,-0.0183181777109671
+"GSE31210","clinical","clinical",0.35,-0.0216165870814827
+"GSE31210","clinical","clinical",0.36,-0.019429870754668
+"GSE31210","clinical","clinical",0.37,-0.0197745764972656
+"GSE31210","clinical","clinical",0.38,-0.0230188849733442
+"GSE31210","clinical","clinical",0.39,-0.0249073037844997
+"GSE31210","clinical","clinical",0.4,-0.0281002032920191
+"GSE31210","clinical","clinical",0.41,-0.027938910541104
+"GSE31210","clinical","clinical",0.42,-0.0260713480794616
+"GSE31210","clinical","clinical",0.43,-0.0177923021060276
+"GSE31210","clinical","clinical",0.44,-0.0125612745098039
+"GSE31210","clinical","clinical",0.45,-0.0108437314319667
+"GSE31210","clinical","clinical",0.46,-0.00887021475256768
+"GSE31210","clinical","clinical",0.47,-0.0021580959427796
+"GSE31210","clinical","clinical",0.48,-0.00452488687782807
+"GSE31210","clinical","clinical",0.49,-0.00845828527489426
+"GSE31210","clinical","clinical",0.5,0
+"GSE31210","shedden_combined","shedden_combined",0.05,0.0317507181800646
+"GSE31210","shedden_combined","shedden_combined",0.06,0.0214501939053844
+"GSE31210","shedden_combined","shedden_combined",0.07,0.0109281529796358
+"GSE31210","shedden_combined","shedden_combined",0.08,0.000177372033762321
+"GSE31210","shedden_combined","shedden_combined",0.09,-0.0161259399842505
+"GSE31210","shedden_combined","shedden_combined",0.1,-0.0268087247971773
+"GSE31210","shedden_combined","shedden_combined",0.11,-0.0357774632251906
+"GSE31210","shedden_combined","shedden_combined",0.12,-0.0404334052013456
+"GSE31210","shedden_combined","shedden_combined",0.13,-0.0462886616375246
+"GSE31210","shedden_combined","shedden_combined",0.14,-0.0482322926160554
+"GSE31210","shedden_combined","shedden_combined",0.15,-0.0467111741096756
+"GSE31210","shedden_combined","shedden_combined",0.16,-0.0478437120555003
+"GSE31210","shedden_combined","shedden_combined",0.17,-0.0413409254655187
+"GSE31210","shedden_combined","shedden_combined",0.18,-0.0340296685881921
+"GSE31210","shedden_combined","shedden_combined",0.19,-0.0294609451554244
+"GSE31210","shedden_combined","shedden_combined",0.2,-0.0328895309908429
+"GSE31210","shedden_combined","shedden_combined",0.21,-0.0311366724635162
+"GSE31210","shedden_combined","shedden_combined",0.22,-0.0287771841838363
+"GSE31210","shedden_combined","shedden_combined",0.23,-0.028472575212939
+"GSE31210","shedden_combined","shedden_combined",0.24,-0.030667437242905
+"GSE31210","shedden_combined","shedden_combined",0.25,-0.0193235371374712
+"GSE31210","shedden_combined","shedden_combined",0.26,-0.0243556068364252
+"GSE31210","shedden_combined","shedden_combined",0.27,-0.0269467025178173
+"GSE31210","shedden_combined","shedden_combined",0.28,-0.0275378830404006
+"GSE31210","shedden_combined","shedden_combined",0.29,-0.0258294077804812
+"GSE31210","shedden_combined","shedden_combined",0.3,-0.0259747255545575
+"GSE31210","shedden_combined","shedden_combined",0.31,-0.0301164450780819
+"GSE31210","shedden_combined","shedden_combined",0.32,-0.0306703207510589
+"GSE31210","shedden_combined","shedden_combined",0.33,-0.0297681609720034
+"GSE31210","shedden_combined","shedden_combined",0.34,-0.0285364145658263
+"GSE31210","shedden_combined","shedden_combined",0.35,-0.0371956474897651
+"GSE31210","shedden_combined","shedden_combined",0.36,-0.027420343137255
+"GSE31210","shedden_combined","shedden_combined",0.37,-0.0279065649248205
+"GSE31210","shedden_combined","shedden_combined",0.38,-0.0240354206198609
+"GSE31210","shedden_combined","shedden_combined",0.39,-0.0270009643201543
+"GSE31210","shedden_combined","shedden_combined",0.4,-0.0267565359477125
+"GSE31210","shedden_combined","shedden_combined",0.41,-0.0194179366661919
+"GSE31210","shedden_combined","shedden_combined",0.42,-0.0270211532889018
+"GSE31210","shedden_combined","shedden_combined",0.43,-0.0298171900339083
+"GSE31210","shedden_combined","shedden_combined",0.44,-0.0248783724015922
+"GSE31210","shedden_combined","shedden_combined",0.45,-0.019371919890951
+"GSE31210","shedden_combined","shedden_combined",0.46,-0.0229363350278383
+"GSE31210","shedden_combined","shedden_combined",0.47,-0.0302133431989147
+"GSE31210","shedden_combined","shedden_combined",0.48,-0.0326797385620915
+"GSE31210","shedden_combined","shedden_combined",0.49,-0.0256262384290066
+"GSE31210","shedden_combined","shedden_combined",0.5,-0.017825311942959
+"GSE50081","all","Treat All",0.05,0.205255774796636
+"GSE50081","all","Treat All",0.06,0.1968010489966
+"GSE50081","all","Treat All",0.07,0.188164501136349
+"GSE50081","all","Treat All",0.08,0.179340202235657
+"GSE50081","all","Treat All",0.09,0.170321962699785
+"GSE50081","all","Treat All",0.1,0.161103317840894
+"GSE50081","all","Treat All",0.11,0.151677512423376
+"GSE50081","all","Treat All",0.12,0.14203748415546
+"GSE50081","all","Treat All",0.13,0.132175846042304
+"GSE50081","all","Treat All",0.14,0.122084867507912
+"GSE50081","all","Treat All",0.15,0.111756454184476
+"GSE50081","all","Treat All",0.16,0.1011821262581
+"GSE50081","all","Treat All",0.17,0.090352995249162
+"GSE50081","all","Treat All",0.18,0.0792597390936639
+"GSE50081","all","Treat All",0.19,0.0678925753787709
+"GSE50081","all","Treat All",0.2,0.0562412325710055
+"GSE50081","all","Treat All",0.21,0.0442949190592461
+"GSE50081","all","Treat All",0.22,0.0320422898164159
+"GSE50081","all","Treat All",0.23,0.0194714104633824
+"GSE50081","all","Treat All",0.24,0.0065697184957953
+"GSE50081","all","Treat All",0.25,-0.00667601859092742
+"GSE50081","all","Treat All",0.26,-0.0202797485718859
+"GSE50081","all","Treat All",0.27,-0.0342561834838296
+"GSE50081","all","Treat All",0.28,-0.0486208526988828
+"GSE50081","all","Treat All",0.29,-0.0633901604833741
+"GSE50081","all","Treat All",0.3,-0.0785814484902794
+"GSE50081","all","Treat All",0.31,-0.0942130636857907
+"GSE50081","all","Treat All",0.32,-0.110304432269405
+"GSE50081","all","Treat All",0.33,-0.126876140213725
+"GSE50081","all","Treat All",0.34,-0.143950021126054
+"GSE50081","all","Treat All",0.35,-0.161549252220301
+"GSE50081","all","Treat All",0.36,-0.179698459286243
+"GSE50081","all","Treat All",0.37,-0.198423831655866
+"GSE50081","all","Treat All",0.38,-0.217753248295477
+"GSE50081","all","Treat All",0.39,-0.237716416300321
+"GSE50081","all","Treat All",0.4,-0.258345023238659
+"GSE50081","all","Treat All",0.41,-0.279672904988467
+"GSE50081","all","Treat All",0.42,-0.301736230936544
+"GSE50081","all","Treat All",0.43,-0.324573708672273
+"GSE50081","all","Treat All",0.44,-0.348226810612849
+"GSE50081","all","Treat All",0.45,-0.372740025351265
+"GSE50081","all","Treat All",0.46,-0.398161136931844
+"GSE50081","all","Treat All",0.47,-0.424541535741878
+"GSE50081","all","Treat All",0.48,-0.451936565275376
+"GSE50081","all","Treat All",0.49,-0.48040590969254
+"GSE50081","all","Treat All",0.5,-0.510014027886391
+"GSE50081","none","Treat None",0.05,0
+"GSE50081","none","Treat None",0.06,0
+"GSE50081","none","Treat None",0.07,0
+"GSE50081","none","Treat None",0.08,0
+"GSE50081","none","Treat None",0.09,0
+"GSE50081","none","Treat None",0.1,0
+"GSE50081","none","Treat None",0.11,0
+"GSE50081","none","Treat None",0.12,0
+"GSE50081","none","Treat None",0.13,0
+"GSE50081","none","Treat None",0.14,0
+"GSE50081","none","Treat None",0.15,0
+"GSE50081","none","Treat None",0.16,0
+"GSE50081","none","Treat None",0.17,0
+"GSE50081","none","Treat None",0.18,0
+"GSE50081","none","Treat None",0.19,0
+"GSE50081","none","Treat None",0.2,0
+"GSE50081","none","Treat None",0.21,0
+"GSE50081","none","Treat None",0.22,0
+"GSE50081","none","Treat None",0.23,0
+"GSE50081","none","Treat None",0.24,0
+"GSE50081","none","Treat None",0.25,0
+"GSE50081","none","Treat None",0.26,0
+"GSE50081","none","Treat None",0.27,0
+"GSE50081","none","Treat None",0.28,0
+"GSE50081","none","Treat None",0.29,0
+"GSE50081","none","Treat None",0.3,0
+"GSE50081","none","Treat None",0.31,0
+"GSE50081","none","Treat None",0.32,0
+"GSE50081","none","Treat None",0.33,0
+"GSE50081","none","Treat None",0.34,0
+"GSE50081","none","Treat None",0.35,0
+"GSE50081","none","Treat None",0.36,0
+"GSE50081","none","Treat None",0.37,0
+"GSE50081","none","Treat None",0.38,0
+"GSE50081","none","Treat None",0.39,0
+"GSE50081","none","Treat None",0.4,0
+"GSE50081","none","Treat None",0.41,0
+"GSE50081","none","Treat None",0.42,0
+"GSE50081","none","Treat None",0.43,0
+"GSE50081","none","Treat None",0.44,0
+"GSE50081","none","Treat None",0.45,0
+"GSE50081","none","Treat None",0.46,0
+"GSE50081","none","Treat None",0.47,0
+"GSE50081","none","Treat None",0.48,0
+"GSE50081","none","Treat None",0.49,0
+"GSE50081","none","Treat None",0.5,0
+"GSE50081","clinical","clinical",0.05,0.205255774796636
+"GSE50081","clinical","clinical",0.06,0.1968010489966
+"GSE50081","clinical","clinical",0.07,0.188164501136349
+"GSE50081","clinical","clinical",0.08,0.179340202235657
+"GSE50081","clinical","clinical",0.09,0.170321962699785
+"GSE50081","clinical","clinical",0.1,0.161103317840894
+"GSE50081","clinical","clinical",0.11,0.151677512423376
+"GSE50081","clinical","clinical",0.12,0.14203748415546
+"GSE50081","clinical","clinical",0.13,0.132175846042304
+"GSE50081","clinical","clinical",0.14,0.122084867507912
+"GSE50081","clinical","clinical",0.15,0.114901349230961
+"GSE50081","clinical","clinical",0.16,0.106242137209927
+"GSE50081","clinical","clinical",0.17,0.0993806806091443
+"GSE50081","clinical","clinical",0.18,0.082549830543684
+"GSE50081","clinical","clinical",0.19,0.0780905692580219
+"GSE50081","clinical","clinical",0.2,0.0697560657667072
+"GSE50081","clinical","clinical",0.21,0.0606441605538449
+"GSE50081","clinical","clinical",0.22,0.0346004029899452
+"GSE50081","clinical","clinical",0.23,0.0398736216485581
+"GSE50081","clinical","clinical",0.24,0.0436882082163996
+"GSE50081","clinical","clinical",0.25,0.0308434283715975
+"GSE50081","clinical","clinical",0.26,0.0389058795084291
+"GSE50081","clinical","clinical",0.27,0.0367848923557776
+"GSE50081","clinical","clinical",0.28,0.046085084829122
+"GSE50081","clinical","clinical",0.29,0.0461391230152999
+"GSE50081","clinical","clinical",0.3,0.061891290237747
+"GSE50081","clinical","clinical",0.31,0.062740713796645
+"GSE50081","clinical","clinical",0.32,0.051124859392576
+"GSE50081","clinical","clinical",0.33,0.0384128380197059
+"GSE50081","clinical","clinical",0.34,0.0348192363051393
+"GSE50081","clinical","clinical",0.35,0.0311150622301244
+"GSE50081","clinical","clinical",0.36,0.0272951327152654
+"GSE50081","clinical","clinical",0.37,0.0233539355967601
+"GSE50081","clinical","clinical",0.38,0.0192856030873352
+"GSE50081","clinical","clinical",0.39,0.0150838826267816
+"GSE50081","clinical","clinical",0.4,0.018309742766412
+"GSE50081","clinical","clinical",0.41,0.0055353339467602
+"GSE50081","clinical","clinical",0.42,0.00128648618830765
+"GSE50081","clinical","clinical",0.43,0.00171689065182651
+"GSE50081","clinical","clinical",0.44,-0.0112115615177732
+"GSE50081","clinical","clinical",0.45,-0.0154239979261851
+"GSE50081","clinical","clinical",0.46,-0.0120677850051353
+"GSE50081","clinical","clinical",0.47,-0.0276948926237765
+"GSE50081","clinical","clinical",0.48,-0.0241921117326397
+"GSE50081","clinical","clinical",0.49,-0.0188231115073464
+"GSE50081","clinical","clinical",0.5,-0.0290732889158086
+"GSE50081","shedden_combined","shedden_combined",0.05,0.205255774796636
+"GSE50081","shedden_combined","shedden_combined",0.06,0.1968010489966
+"GSE50081","shedden_combined","shedden_combined",0.07,0.188164501136349
+"GSE50081","shedden_combined","shedden_combined",0.08,0.179340202235657
+"GSE50081","shedden_combined","shedden_combined",0.09,0.172221170281926
+"GSE50081","shedden_combined","shedden_combined",0.1,0.163198605857237
+"GSE50081","shedden_combined","shedden_combined",0.11,0.156282517718316
+"GSE50081","shedden_combined","shedden_combined",0.12,0.149581575803207
+"GSE50081","shedden_combined","shedden_combined",0.13,0.143104087283965
+"GSE50081","shedden_combined","shedden_combined",0.14,0.135363591955189
+"GSE50081","shedden_combined","shedden_combined",0.15,0.122112216332818
+"GSE50081","shedden_combined","shedden_combined",0.16,0.116334618732072
+"GSE50081","shedden_combined","shedden_combined",0.17,0.102527013418794
+"GSE50081","shedden_combined","shedden_combined",0.18,0.0992599969996456
+"GSE50081","shedden_combined","shedden_combined",0.19,0.0906200302100077
+"GSE50081","shedden_combined","shedden_combined",0.2,0.089511152566868
+"GSE50081","shedden_combined","shedden_combined",0.21,0.0920855452959785
+"GSE50081","shedden_combined","shedden_combined",0.22,0.0905234964512999
+"GSE50081","shedden_combined","shedden_combined",0.23,0.0913398539678457
+"GSE50081","shedden_combined","shedden_combined",0.24,0.0837035538428705
+"GSE50081","shedden_combined","shedden_combined",0.25,0.0747724455342317
+"GSE50081","shedden_combined","shedden_combined",0.26,0.0808887216718494
+"GSE50081","shedden_combined","shedden_combined",0.27,0.0837874821795006
+"GSE50081","shedden_combined","shedden_combined",0.28,0.0850325094618592
+"GSE50081","shedden_combined","shedden_combined",0.29,0.078340386992089
+"GSE50081","shedden_combined","shedden_combined",0.3,0.0542395865353544
+"GSE50081","shedden_combined","shedden_combined",0.31,0.041037657447934
+"GSE50081","shedden_combined","shedden_combined",0.32,0.0462022392610821
+"GSE50081","shedden_combined","shedden_combined",0.33,0.0459314898303915
+"GSE50081","shedden_combined","shedden_combined",0.34,0.0329330038517407
+"GSE50081","shedden_combined","shedden_combined",0.35,0.0329756100074567
+"GSE50081","shedden_combined","shedden_combined",0.36,0.0248748501348094
+"GSE50081","shedden_combined","shedden_combined",0.37,0.0216683602510373
+"GSE50081","shedden_combined","shedden_combined",0.38,0.0125000255185887
+"GSE50081","shedden_combined","shedden_combined",0.39,0.0193025010803936
+"GSE50081","shedden_combined","shedden_combined",0.4,0.0208964264082374
+"GSE50081","shedden_combined","shedden_combined",0.41,-0.000265765288982395
+"GSE50081","shedden_combined","shedden_combined",0.42,-0.00475039089198279
+"GSE50081","shedden_combined","shedden_combined",0.43,0.0187189076998903
+"GSE50081","shedden_combined","shedden_combined",0.44,0.0114442216462073
+"GSE50081","shedden_combined","shedden_combined",0.45,-0.000866518479448464
+"GSE50081","shedden_combined","shedden_combined",0.46,0.00349647652068183
+"GSE50081","shedden_combined","shedden_combined",0.47,-0.000860120886080867
+"GSE50081","shedden_combined","shedden_combined",0.48,-0.0134262063395922
+"GSE50081","shedden_combined","shedden_combined",0.49,-0.017565112053301
+"GSE50081","shedden_combined","shedden_combined",0.5,-0.0205935796486977

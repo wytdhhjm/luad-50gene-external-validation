@@ -1,0 +1,11 @@
+cohort,reference_model,quantity,absolute_error,baseline_absolute_error
+TCGA-LUAD,clinical,max_abs_error_individual_risk,7.771561172376096e-16,2.220446049250313e-16
+TCGA-LUAD,top50,max_abs_error_individual_risk,2.55351295663786e-15,4.996003610813204e-16
+GSE68465 external,clinical,max_abs_error_individual_risk,6.938893903907228e-16,2.220446049250313e-16
+GSE68465 external,top50,max_abs_error_individual_risk,8.215650382226158e-15,4.996003610813204e-16
+GSE31210,clinical,max_abs_error_individual_risk,7.216449660063518e-16,2.220446049250313e-16
+GSE31210,top50,max_abs_error_individual_risk,2.9976021664879227e-15,4.996003610813204e-16
+GSE50081,clinical,max_abs_error_individual_risk,6.938893903907228e-16,2.220446049250313e-16
+GSE50081,top50,max_abs_error_individual_risk,4.884981308350689e-15,4.996003610813204e-16
+GSE37745,clinical,max_abs_error_auc_brier,6.38378239159465e-16,2.220446049250313e-16
+GSE37745,top50,max_abs_error_auc_brier,1.1102230246251565e-16,4.996003610813204e-16

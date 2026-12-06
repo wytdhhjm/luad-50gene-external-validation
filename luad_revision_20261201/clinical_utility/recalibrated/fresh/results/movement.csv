@@ -1,0 +1,9 @@
+baseline,strategy,reference,direction,n,deaths,censored,alive
+original,selective,clinical,up,4,1,0,3
+original,selective,clinical,down,19,2,0,17
+original,selective,universal,up,4,0,0,4
+original,selective,universal,down,0,0,0,0
+updated,selective,clinical,up,14,6,0,8
+updated,selective,clinical,down,5,1,0,4
+updated,selective,universal,up,0,0,0,0
+updated,selective,universal,down,1,1,0,0

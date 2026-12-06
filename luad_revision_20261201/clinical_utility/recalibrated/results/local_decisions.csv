@@ -1,0 +1,9 @@
+cohort,evaluation,n,tested,assessments_clinical,assessments_selective,assessments_universal,different_from_universal
+GSE68465 external,frozen,165,88,128,114,112,4
+GSE68465 external,crossfit,165,83,64,71,74,5
+GSE31210,frozen,204,149,142,107,105,2
+GSE31210,crossfit,204,26,2,9,10,1
+GSE50081,frozen,127,50,111,104,103,1
+GSE50081,crossfit,127,69,71,73,75,2
+GSE37745,frozen,89,55,71,60,60,0
+GSE37745,crossfit,89,6,87,87,84,3

@@ -1,0 +1,20 @@
+\clearpage\stitle{S17. Two-year performance of the frozen coefficients}
+The post hoc 24-month comparison used the joint ridge model. All coefficients and molecular references were held fixed. TCGA development risk sets up to 24 months determined $H_0(24)$ by Breslow estimation: 0.04900911 (clinical), 0.01730405 (unpenalised 50-gene model) and 0.04038517 (joint ridge). The time horizon changed in the IPCW Brier score, cumulative/dynamic AUC and evaluation-cohort censoring distribution. At Moffitt, 53 patients died by 24 months, 62 were censored earlier and 206 remained under follow-up beyond 24 months. The respective TRACERx counts were 19, 4 and 106.
+
+\paragraph{Table S17. Paired ridge-minus-comparator differences at 24 months.}
+\begin{center}\small\begin{tabular}{@{}lrlrr@{}}\toprule
+Cohort & Deaths & Comparator & $\Delta$Brier (95\% CI) & $\Delta$AUC (95\% CI)\\
+\midrule
+US & 27 & Clinical & $-0.0087$ ($-0.0158$, $-0.0018$) & $+0.090$ ($+0.007$, $+0.177$)\\
+US & 27 & Unpenalised 50 & $-0.0951$ ($-0.1390$, $-0.0506$) & $+0.205$ ($+0.092$, $+0.321$)\\
+Japan & 11 & Clinical & $+0.0000$ ($-0.0056$, $+0.0047$) & $-0.008$ ($-0.040$, $+0.021$)\\
+Japan & 11 & Unpenalised 50 & $-0.0618$ ($-0.0967$, $-0.0308$) & $+0.341$ ($+0.146$, $+0.580$)\\
+Canada & 23 & Clinical & $-0.0087$ ($-0.0178$, $+0.0004$) & $+0.120$ ($+0.020$, $+0.223$)\\
+Canada & 23 & Unpenalised 50 & $-0.0735$ ($-0.1183$, $-0.0316$) & $+0.175$ ($+0.031$, $+0.329$)\\
+Pooled original & 61 & Clinical & $-0.0052$ ($-0.0191$, $+0.0088$) & $+0.058$ ($-0.135$, $+0.252$)\\
+Pooled original & 61 & Unpenalised 50 & $-0.0735$ ($-0.1222$, $-0.0248$) & $+0.218$ ($+0.036$, $+0.400$)\\
+Moffitt & 53 & Clinical & $-0.0090$ ($-0.0156$, $-0.0028$) & $+0.074$ ($+0.016$, $+0.139$)\\
+TRACERx & 19 & Clinical & $-0.0147$ ($-0.0240$, $-0.0060$) & $+0.126$ ($+0.048$, $+0.213$)\\
+\bottomrule\end{tabular}\end{center}
+
+Individual cohort intervals use 2,000 paired patient bootstrap resamples with censoring weights re-estimated per resample. The original three cohorts were pooled using DerSimonian--Laird heterogeneity and modified Knapp--Hartung intervals (two degrees of freedom), using the paired influence-function standard errors from \texttt{riskRegression::Score}. Separate implementations agreed on all point estimates to within $10^{-8}$. Positive AUC and negative Brier differences favour ridge.

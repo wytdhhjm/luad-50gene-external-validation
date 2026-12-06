@@ -1,0 +1,7 @@
+cohort,eligible,events_36m,paired_TN,paired_TN_events_36m,missing_T_or_N,participation
+TCGA-LUAD,383,82,377,81,6,development
+GSE68465 external,165,35,165,35,0,external
+GSE31210,204,16,0,0,204,no recorded T/N pair
+GSE50081,127,29,127,29,0,external
+GSE37745,89,33,0,0,89,no recorded T/N pair
+GSE30219,84,25,84,25,0,external

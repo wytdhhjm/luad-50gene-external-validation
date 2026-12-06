@@ -1,0 +1,50 @@
+\clearpage
+\stitle{S19. Hallmark enrichment and comparison with fixed expression programs}
+\textbf{Table S19A. Hallmark gene sets in the 50-gene panel.}
+We applied a one-sided hypergeometric test to all 50 human Hallmark sets using the 12,414 genes eligible for screening as the background. We mapped unique gene-symbol aliases using the frozen NCBI Gene catalogue and controlled the false discovery rate across the 50 sets using Benjamini--Hochberg adjustment. The table shows all sets with $q<0.05$ and the two proliferation sets examined in this post hoc analysis.
+\begin{center}\small\begin{tabular}{@{}lrrrr>{\raggedright\arraybackslash}p{59mm}@{}}\toprule
+Hallmark set & In background & Hits & Expected & $q$ & Panel members \\\midrule
+Hypoxia & 194 & 7 & 0.78 & 0.000578 & ADM, ANGPTL4, ERO1A, GAPDH, HK2, LDHA, PDGFB \\
+Glycolysis & 190 & 6 & 0.77 & 0.0027 & ANGPTL4, B4GALT1, ERO1A, HK2, LDHA, PKP2 \\
+mTORC1 signalling & 198 & 5 & 0.80 & 0.0194 & ERO1A, GAPDH, HK2, LDHA, PLK1 \\
+G2/M checkpoint & 200 & 1 & 0.81 & 0.844 & PLK1 \\
+E2F targets & 189 & 1 & 0.76 & 0.844 & PLK1 \\
+\bottomrule\end{tabular}\end{center}
+The hypoxia and glycolysis sets shared four panel genes (ANGPTL4, ERO1A, HK2 and LDHA). The 10 pairs of outer training folds shared a median of 15 of 50 selected genes (range 9--19). IMPG1 appeared in none of the five fold-specific lists, whereas MYOZ1 appeared in four.
+
+\paragraph{Program definition and external scoring.}
+We took all 200 members of each of the Hypoxia and G2/M Checkpoint sets from the \href{https://data.broadinstitute.org/gsea-msigdb/msigdb/release/2026.1.Hs/h.all.v2026.1.Hs.symbols.gmt}{MSigDB 2026.1.Hs Hallmark release} (\href{https://doi.org/10.1016/j.cels.2015.12.004}{Liberzon et al.}). For each patient we averaged the cohort-standardised expression values within each program, then averaged the two program means with equal weight. Three genes belong to both programs. We also evaluated each program separately. For each score we fitted one coefficient in the 383 TCGA patients, with the frozen age, sex and stage linear predictor as an offset. The Cox fit used Efron ties and 36-month administrative censoring. We estimated the 36-month Breslow baseline in TCGA and transported the slope and baseline together. The complete combined score had coefficient 1.63647 and baseline cumulative hazard 0.075741. Higher scores predicted higher mortality in TCGA.
+
+The older US microarray lacked measurements for six Hypoxia genes, and the Moffitt platform lacked one member of each program. We therefore also compared a common version with the same gene membership across the seven ridge-evaluable external cohorts, comprising 193 Hypoxia and 199 G2/M genes (389 distinct genes). Membership depended only on assay coverage. This score had TCGA coefficient 1.60654 and baseline cumulative hazard 0.075804. All seven external cohorts used that same fitted score. Neither combined definition could score any of the 92 Aichi patients with the deposited measurements. Online Resource 2 lists coverage, coefficients, baselines, separate program comparisons and all 50 enrichment results.
+
+\textbf{Table S19B. Complete Hypoxia and G2/M programs.} Paired three-year differences (program model minus comparator). Smaller Brier scores and larger AUCs favour the program model.
+\begin{center}\small\begin{tabular}{@{}lrrrrr@{}}\toprule Cohort & $n$ & \multicolumn{2}{c}{Versus clinical} & \multicolumn{2}{c}{Versus 50-gene ridge}\\\cmidrule(lr){3-4}\cmidrule(l){5-6} & & $\Delta$Brier & $\Delta$AUC & $\Delta$Brier & $\Delta$AUC\\\midrule
+TCGA (apparent) & 383 & $-0.0124$ & $+0.083$ & $+0.0167$ & $-0.051$ \\
+Japan & 204 & $+0.0023$ & $-0.005$ & $-0.0036$ & $+0.021$ \\
+Canada & 127 & $-0.0062$ & $+0.057$ & $+0.0031$ & $-0.033$ \\
+Sweden & 89 & $-0.0056$ & $+0.001$ & $+0.0042$ & $-0.008$ \\
+France & 84 & $-0.0292$ & $+0.237$ & $-0.0108$ & $+0.032$ \\
+TRACERx & 129 & $+0.0400$ & $-0.056$ & $+0.0554$ & $-0.152$ \\
+\bottomrule\end{tabular}\end{center}
+\clearpage
+\textbf{Table S19C. Common-platform Hypoxia and G2/M programs.} Paired three-year differences (program model minus comparator). Smaller Brier scores and larger AUCs favour the program model.
+\begin{center}\small\begin{tabular}{@{}lrrrrr@{}}\toprule Cohort & $n$ & \multicolumn{2}{c}{Versus clinical} & \multicolumn{2}{c}{Versus 50-gene ridge}\\\cmidrule(lr){3-4}\cmidrule(l){5-6} & & $\Delta$Brier & $\Delta$AUC & $\Delta$Brier & $\Delta$AUC\\\midrule
+TCGA (apparent) & 383 & $-0.0123$ & $+0.084$ & $+0.0168$ & $-0.050$ \\
+US & 165 & $-0.0084$ & $+0.043$ & $+0.0002$ & $-0.013$ \\
+Japan & 204 & $+0.0019$ & $-0.004$ & $-0.0040$ & $+0.022$ \\
+Canada & 127 & $-0.0066$ & $+0.058$ & $+0.0027$ & $-0.031$ \\
+Sweden & 89 & $-0.0057$ & $+0.001$ & $+0.0041$ & $-0.008$ \\
+France & 84 & $-0.0286$ & $+0.235$ & $-0.0102$ & $+0.030$ \\
+Moffitt & 321 & $-0.0079$ & $+0.046$ & $+0.0090$ & $-0.038$ \\
+TRACERx & 129 & $+0.0382$ & $-0.054$ & $+0.0536$ & $-0.150$ \\
+\bottomrule\end{tabular}\end{center}
+The complete combined score had a higher Brier score than ridge in TRACERx (difference $+0.0554$, 95\% CI $+0.0198$ to $+0.0910$) and lower AUC ($-0.152$, $-0.266$ to $-0.037$). Across the three original cohorts, differences between the common-platform score and ridge were $-0.0020$ ($-0.0109$ to $+0.0068$) for Brier and $+0.001$ ($-0.067$ to $+0.069$) for AUC (modified Knapp--Hartung intervals). The program and ridge models differ in both their genes and their fitted weights.
+
+\textbf{Table S19D. Descriptive results by EGFR mutation status in GSE31210.}
+The source annotations distinguished EGFR mutation-positive tumours from KRAS mutation-positive, ALK fusion-positive and EGFR/KRAS/ALK-negative tumours. The latter three groups form the other-genotype comparison. Separate unadjusted survival models in the two strata estimated NKX2-1 hazard ratios per whole-cohort expression SD through 36 months.
+\begin{center}\small\begin{tabular}{@{}lrrcccc@{}}\toprule
+Genotype & $n$ & Deaths & Clinical AUC & Ridge AUC & Program AUC & NKX2-1 HR (95\% CI) \\\midrule
+EGFR mutant & 116 & 7 & 0.768 & 0.765 & 0.789 & 0.81 (0.28--2.38) \\
+Other genotypes & 88 & 9 & 0.845 & 0.794 & 0.817 & 0.67 (0.40--1.10) \\
+\bottomrule\end{tabular}\end{center}
+Source annotations are available from \href{https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE31210}{GEO GSE31210}. The paired performance contrasts used cohort-specific reverse Kaplan--Meier censoring weights and influence-function intervals from \texttt{riskRegression::Score}, conditional on the fitted model and available expression batch.

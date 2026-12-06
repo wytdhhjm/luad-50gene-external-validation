@@ -1,0 +1,5 @@
+﻿cohort,source_records,eligible,deaths_by_36m,censored_by_36m,observed_beyond_36m,exact_record_or_label_matches_with_existing_tables,passes_numeric_screen
+GSE13213,117,92,14,0,78,0,True
+GSE72094,442,321,70,190,61,0,True
+GSE26939,116,72,22,14,36,0,False
+TRACERx421,421,176,33,12,131,0,True

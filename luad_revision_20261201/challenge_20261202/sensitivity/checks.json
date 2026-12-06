@@ -1,0 +1,19 @@
+{
+  "seed": 20261202,
+  "bootstrap_replicates": 10000,
+  "cohort_order": [
+    "GSE68465 external",
+    "GSE50081",
+    "GSE30219"
+  ],
+  "weights_as_counts": {
+    "GSE68465 external": 165,
+    "GSE50081": 127,
+    "GSE30219": 84
+  },
+  "input_sha256": "ca8d08ec7ae7270d755063b4b5e447e62b3f8dac00d92b034631fd10fed5a661",
+  "denominator": "combined sample size in the contributing cohorts",
+  "separate_cohort_random_streams": true,
+  "max_allowed_point_error": 1e-10,
+  "original_reference": "pathology/results/performance.csv"
+}

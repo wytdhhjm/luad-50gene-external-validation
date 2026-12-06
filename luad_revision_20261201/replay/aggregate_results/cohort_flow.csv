@@ -1,0 +1,5 @@
+"cohort","records","eligible_tumours","complete_data","stage_I","stage_II","stage_III_IV","missing_or_unmapped"
+"TCGA-LUAD",510,510,489,264,119,106,21
+"GSE68465",462,443,439,276,95,68,4
+"GSE31210",246,204,204,162,42,0,0
+"GSE50081",181,127,127,92,35,0,0

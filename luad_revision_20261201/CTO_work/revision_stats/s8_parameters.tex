@@ -1,0 +1,47 @@
+\clearpage
+\paragraph{Table S8b. Parameters for the joint ridge and fixed-offset models.}
+\textit{Panel A.} Frozen TCGA gene coefficients. For a gene with measured expression $x_j$, reference mean $\mu_j$ and sample standard deviation $s_j$, define $z_j=(x_j-\mu_j)/s_j$ and $M=\sum_j b_jz_j$. Expression units and probe choices must match the reference. The primary analyses used a separate reference within each cohort. The GPL570 fixed-reference analysis used the Canadian parameters described in S14.
+\begingroup\renewcommand{\arraystretch}{1.02}
+\begin{center}\small\begin{tabular}{@{}lrlrlr@{}}\toprule
+Gene & $b_j$ & Gene & $b_j$ & Gene & $b_j$\\
+\midrule
+ADM & $0.01504615$ & GLS2 & $-0.00975218$ & PDGFB & $0.02215969$\\
+ANGPTL4 & $0.01927350$ & GMPR & $-0.01367691$ & PEBP1 & $-0.01487227$\\
+ARHGAP11A & $0.00740315$ & GNMT & $-0.01206277$ & PKP2 & $0.01602741$\\
+ASPM & $0.01074302$ & GPD1L & $-0.00699833$ & PLK1 & $0.00885091$\\
+B4GALT1 & $0.01685818$ & HJURP & $0.00979685$ & PRKCD & $-0.01563211$\\
+BEX4 & $-0.01187947$ & HK2 & $0.01721966$ & SIRT4 & $-0.01515416$\\
+C3orf18 & $-0.01085011$ & IMPG1 & $-0.01454722$ & SLC47A1 & $-0.01324381$\\
+CENPU & $0.01357109$ & IRX5 & $-0.01535795$ & TFAP2A & $0.02085529$\\
+CERS4 & $-0.01221434$ & IVD & $-0.01387424$ & TLE1 & $0.01723168$\\
+DAAM2 & $-0.01758162$ & KIF14 & $0.01183905$ & TUSC2 & $-0.01664227$\\
+DKK1 & $0.01696644$ & KREMEN2 & $0.02060906$ & USP4 & $-0.01595122$\\
+ERO1A & $0.01727654$ & LDHA & $0.01758359$ & VANGL1 & $0.01160808$\\
+FAM117A & $-0.00827642$ & LYPD3 & $0.01528440$ & VEGFC & $0.01199034$\\
+FKBP6 & $-0.02115483$ & MELTF & $0.01351015$ & WDR91 & $-0.01647276$\\
+FSCN1 & $0.01412430$ & MRNIP & $-0.01249730$ & ZNF44 & $-0.00975825$\\
+GAPDH & $0.00918851$ & MYOZ1 & $-0.01547869$ & ZNF493 & $-0.01207108$\\
+GCDH & $-0.01841526$ & NKX2-1 & $-0.00688535$ &  & \\
+\bottomrule\end{tabular}\end{center}
+\endgroup
+\textit{Panel B.} Prediction coefficients by clinical specification. Age is in years. Male, stage II, T2, T3/4 and node-positive each use a 0/1 indicator. T1 and N0 are the reference categories in the separate T/N model. For the joint fit the molecular contribution is the fitted sum in Panel A. Each offset fit fixes that same sum with coefficient one. The absolute risk is $1-\exp[-H_0(36)\exp(\eta)]$ where $\eta$ is the clinical linear predictor plus $M$.
+\begin{center}\small\begin{tabular}{@{}lrrr@{}}\toprule
+Term & Joint ridge ($n=383$) & Stage offset ($n=377$) & T/N offset ($n=377$)\\
+\midrule
+Age & $0.01903572$ & $0.01716465$ & $0.01666868$\\
+Male & $0.13262554$ & $0.13283567$ & $0.15640160$\\
+Stage II & $0.83204218$ & $0.83031165$ & ---\\
+T2 & --- & --- & $-0.12206353$\\
+T3/4 & --- & --- & $0.50363811$\\
+Node-positive & --- & --- & $0.68686001$\\
+Molecular score & Panel A & 1 (fixed) & 1 (fixed)\\
+$H_0(36)$ & 0.0698021441 & 0.0781458094 & 0.0951962631\\
+\bottomrule\end{tabular}\end{center}
+
+Online Resource 2 includes the full-precision parameters and an executable prediction example.
+
+\paragraph{Ridge objective and penalty scale.} The R function \texttt{glmnet::glmnet} (glmnet 5.1) fitted the 36-month administratively censored Cox outcome with Efron ties, \texttt{alpha=0} and \texttt{standardize=FALSE}. Each training split centred and scaled gene columns before fitting. Age and the clinical indicators entered in their original units. With three zero clinical penalty factors and 50 unit gene penalty factors, glmnet internally rescales each gene's factor to $53/50$. For $n$ training patients and Efron's log partial likelihood $\ell_E$, the fitted objective is
+\[
+-\ell_E(\beta)/n + \frac{\lambda}{2}\frac{53}{50}\sum_{j=1}^{50} b_j^2 .
+\]
+The selected value 3 is already on the glmnet scale. In the full TCGA sample it corresponds to $\lambda^*=3(383)(53/50)=1217.94$ in the convention $-\ell_E+(\lambda^*/2)\sum_j b_j^2$. Evaluation of the score equations at the released coefficients gave a maximum absolute gene-gradient residual of $3.3\times10^{-6}$ on the per-patient scale. See the \href{https://glmnet.stanford.edu/articles/glmnet.html}{glmnet objective and penalty factors} and \href{https://glmnet.stanford.edu/articles/Coxnet.html}{Cox model documentation}.

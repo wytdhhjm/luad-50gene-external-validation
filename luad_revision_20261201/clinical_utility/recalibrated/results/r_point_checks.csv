@@ -1,0 +1,53 @@
+"cohort","measure","comparisons","max_absolute_difference"
+"GSE68465 external","ID allocation",165,0
+"GSE68465 external","clinical Breslow factor",5,5.55111512312578e-16
+"GSE68465 external","clinical patient risk",165,2.77555756156289e-16
+"GSE68465 external","ridge Breslow factor",5,3.33066907387547e-16
+"GSE68465 external","ridge patient risk",165,2.22044604925031e-16
+"GSE68465 external","frozen / calibration",4,5.55111512312578e-17
+"GSE68465 external","frozen / patient decisions",5,0
+"GSE68465 external","crossfit / calibration",4,2.77555756156289e-17
+"GSE68465 external","crossfit / patient decisions",5,0
+"GSE68465 external","frozen net benefit and paired contrasts",12,1.77635683940025e-15
+"GSE68465 external","crossfit net benefit and paired contrasts",12,7.105427357601e-15
+"GSE68465 external","crossfit_minus_frozen net benefit and paired contrasts",10,6.27276008913213e-15
+"GSE68465 external","reclassification and follow-up counts",144,0
+"GSE31210","ID allocation",204,0
+"GSE31210","clinical Breslow factor",5,1.66533453693773e-16
+"GSE31210","clinical patient risk",204,8.32667268468867e-17
+"GSE31210","ridge Breslow factor",5,1.94289029309402e-16
+"GSE31210","ridge patient risk",204,1.94289029309402e-16
+"GSE31210","frozen / calibration",4,0
+"GSE31210","frozen / patient decisions",5,0
+"GSE31210","crossfit / calibration",4,2.77555756156289e-17
+"GSE31210","crossfit / patient decisions",5,0
+"GSE31210","frozen net benefit and paired contrasts",12,1.77635683940025e-15
+"GSE31210","crossfit net benefit and paired contrasts",12,1.77635683940025e-15
+"GSE31210","crossfit_minus_frozen net benefit and paired contrasts",10,2.22044604925031e-15
+"GSE31210","reclassification and follow-up counts",144,0
+"GSE50081","ID allocation",127,0
+"GSE50081","clinical Breslow factor",5,3.33066907387547e-16
+"GSE50081","clinical patient risk",127,2.22044604925031e-16
+"GSE50081","ridge Breslow factor",5,6.66133814775094e-16
+"GSE50081","ridge patient risk",127,3.88578058618805e-16
+"GSE50081","frozen / calibration",4,5.55111512312578e-17
+"GSE50081","frozen / patient decisions",5,0
+"GSE50081","crossfit / calibration",4,5.55111512312578e-17
+"GSE50081","crossfit / patient decisions",5,0
+"GSE50081","frozen net benefit and paired contrasts",12,1.55431223447522e-15
+"GSE50081","crossfit net benefit and paired contrasts",12,8.65973959207622e-15
+"GSE50081","crossfit_minus_frozen net benefit and paired contrasts",10,9.88098491916389e-15
+"GSE50081","reclassification and follow-up counts",144,0
+"GSE37745","ID allocation",89,0
+"GSE37745","clinical Breslow factor",5,6.66133814775094e-16
+"GSE37745","clinical patient risk",89,2.22044604925031e-16
+"GSE37745","ridge Breslow factor",5,8.88178419700125e-16
+"GSE37745","ridge patient risk",89,2.77555756156289e-16
+"GSE37745","frozen / calibration",4,1.11022302462516e-16
+"GSE37745","frozen / patient decisions",5,0
+"GSE37745","crossfit / calibration",4,1.11022302462516e-16
+"GSE37745","crossfit / patient decisions",5,0
+"GSE37745","frozen net benefit and paired contrasts",12,1.4210854715202e-14
+"GSE37745","crossfit net benefit and paired contrasts",12,1.4210854715202e-14
+"GSE37745","crossfit_minus_frozen net benefit and paired contrasts",10,1.99840144432528e-14
+"GSE37745","reclassification and follow-up counts",144,0

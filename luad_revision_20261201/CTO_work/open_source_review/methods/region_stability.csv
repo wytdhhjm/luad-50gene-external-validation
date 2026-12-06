@@ -1,0 +1,2 @@
+"total_patients","regions","multiple_patients","min_regions","max_regions","multi_median_range","multi_q75_range","multi_max_range","any_region_crosses_20pct","opposite_first_last_at_20pct","first_above","last_above"
+129,297,103,1,5,0.025714906494231,0.0525834980400368,0.245892183077859,10,8,99,97

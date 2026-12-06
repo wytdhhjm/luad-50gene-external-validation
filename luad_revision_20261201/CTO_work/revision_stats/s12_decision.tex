@@ -1,0 +1,24 @@
+\paragraph{French decision curves and donor sensitivity.}
+At a 20\% threshold, a referral of a three-year survivor contributes a penalty of 0.25 relative to a referral of a patient who died. The observed French outcome counts were 25 deaths and 59 survivors. The table gives point estimates for each strategy. The pooled baseline used the US, Japan, Canada and Sweden. The sensitivity analysis omitted Japan, where three-year mortality was 8.0\%. Each model received its own Breslow baseline update. The molecular coefficients and risk ranking were fixed.
+\begin{center}\small\begin{tabular}{@{}llrrrrr@{}}\toprule
+Baseline & Strategy & Multiplier & Mean risk (\%) & TP & FP & Net benefit/100\\
+\midrule
+TCGA & Clinical & 1.000 & 23.6 & 23 & 46 & 13.69\\
+TCGA & Ridge & 1.000 & 23.9 & 22 & 28 & 17.86\\
+Four donors & Clinical & 0.679 & 16.8 & 4 & 6 & 2.98\\
+Four donors & Ridge & 0.670 & 16.9 & 10 & 10 & 8.93\\
+Without Japan & Clinical & 0.889 & 21.3 & 14 & 31 & 7.44\\
+Without Japan & Ridge & 0.891 & 21.7 & 21 & 22 & 18.45\\
+Any & Refer all & --- & --- & 25 & 59 & 12.20\\
+Any & Refer none & --- & --- & 0 & 0 & 0.00\\
+\bottomrule\end{tabular}\end{center}
+
+TP and FP count deaths and survivors among hypothetical referrals. Referring everyone yielded 12.20 per 100 and referring nobody yielded zero. Both models with the four-donor baseline fell below the refer-all strategy at this threshold. Omitting Japan increased both baseline multipliers, with ridge net benefit reaching 18.45 per 100. Mean ridge risk remained below the observed French mortality of 29.8\%.
+
+\begin{center}\includegraphics[width=.97\linewidth]{revision_stats/decision_curves.pdf}\end{center}
+\textbf{Figure S2. French net benefit across risk thresholds.} Each point uses observed binary status at 36 months and the same 84 patients. The curves show model-based referral, referral of all patients and referral of nobody, under three choices of baseline. Thresholds are spaced one percentage point apart.
+
+\clearpage
+\stitle{S12 (continued). Risk ranking and fixed assessment capacity}
+\begin{center}\includegraphics[width=.98\linewidth]{revision_stats/FigS3.png}\end{center}
+\textbf{Figure S3. Risk ranking and deaths identified under a fixed referral capacity.} Each cohort contributed the same patients to the comparison of the joint 50-gene ridge model and the age, sex and stage I/II model. Panel (a) shows the difference in three-year AUC. In panel (b), each model selected the highest-risk fifth, rounded up, and the outcome was the additional three-year deaths identified per 100 eligible patients. Bars show paired 95\% confidence intervals. The French simulation had 17 places for 84 patients. The clinical model selected six and the joint ridge model nine of the 25 patients who died within three years (difference 3.57 per 100, 95\% CI $-2.38$ to $+8.33$).

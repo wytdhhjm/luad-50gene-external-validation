@@ -1,0 +1,42 @@
+{
+  "original_input_hashes_matched": 13,
+  "original_three_cohort_pooled_brier_from_released_contrasts": {
+    "clinical": [
+      -0.003248627055601709,
+      -0.026781149794222338,
+      0.020283895683018922
+    ],
+    "ranked50_ordinary": [
+      -0.10815413763640833,
+      -0.17221023801688626,
+      -0.044098037255930395
+    ]
+  },
+  "tcga_expression_entries_verified_at_export_precision": 10439700,
+  "cohort_model_pairs_rescored": 40,
+  "fixed_panel_tcga_refit": {
+    "n": 383.0,
+    "deaths": 82.0,
+    "coefficients": 53.0,
+    "max_beta_error": 3.33066907387547e-16,
+    "baseline_h36": 0.0698021440795084,
+    "h36_error": 0.0
+  },
+  "moffitt": {
+    "patients": 321,
+    "bootstrap_draws": 2000,
+    "max_python_R_risk_difference": 8.881784197001249e-16
+  },
+  "tracerx": {
+    "patients": 129,
+    "r_verified_point_estimates": 8,
+    "contrast_intervals_reproduced": 4
+  },
+  "tracerx_source_sha256": {
+    "2022-10-17_rsem_tpm_mat.fst": "45d9212f0fa62c3486574e30275dc6d767cdd01a0976d0224ef448fb4f3bee75",
+    "2022-10-18all_metadata.fst": "318962ece542614e241f6ee3e19bf588245f3928088f745495288244818ae32f",
+    "sampleOverview.txt": "f1e877a845ca8a1125887a688bfa359fd19cde0f674a1436dc0a3f2ab8b3c78e",
+    "20221109_TRACERx421_all_patient_df.rds": "4e23d98eca8c5946c95aaec00f854a36419a17fb2a4984b8424b752e3c60f860",
+    "20221109_TRACERx421_all_tumour_df.rds": "674ef21b52cb565eb6bad47d8e5f42784c67db9d02248ab509e360877d1da472"
+  }
+}

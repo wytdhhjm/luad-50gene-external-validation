@@ -1,0 +1,11 @@
+﻿filename,bytes,sha256,url
+20221109_LUAD_input_plot_df_all.248.RDS,25643,c696f500206dc8f422ad006d507c66b4795942d5f7f2539f7800ff9b806638f4,https://zenodo.org/api/records/7683605/files/20221109_LUAD_input_plot_df_all.248.RDS/content
+20221109_TRACERx421_all_patient_df.rds,17067,4e23d98eca8c5946c95aaec00f854a36419a17fb2a4984b8424b752e3c60f860,https://zenodo.org/api/records/7683605/files/20221109_TRACERx421_all_patient_df.rds/content
+20221109_TRACERx421_all_tumour_df.rds,9821,674ef21b52cb565eb6bad47d8e5f42784c67db9d02248ab509e360877d1da472,https://zenodo.org/api/records/7683605/files/20221109_TRACERx421_all_tumour_df.rds/content
+GSE13213.soft,388767,a5c8116b45a80da807e44e1d1db682826d1746b028813f0d7f37a1d4233f4b97,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE13213&targ=gsm&form=text&view=brief
+GSE26939.soft,556104,9a271f4bf17a51e087e6688dbc622d28c6ab5d5399d5c5a5782c5b220b2e6c52,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE26939&targ=gsm&form=text&view=brief
+GSE72094.soft,1542369,f6d18ee705b81e143cb27089c5ff78b6bfb5a50d205123de1439cac709bd9ade,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE72094&targ=gsm&form=text&view=brief
+luad_cptac_2020_patients.json,294978,4e85ed3ce0c11f4d73f291876f899a37a62848c1506e683657965cceb4a97842,https://www.cbioportal.org/api/studies/luad_cptac_2020/clinical-data?clinicalDataType=PATIENT&pageSize=100000
+luad_cptac_gdc_patients.json,388314,fb58da3f80495419da7852db5b7be596a36d892750ab615c33c7a45951c40c52,https://www.cbioportal.org/api/studies/luad_cptac_gdc/clinical-data?clinicalDataType=PATIENT&pageSize=100000
+luad_cptac_gdc_samples.json,535306,94e2fcc056bbded4f0ae3eab354db68e00e855e19fb359015d4ddc6626fcb6eb,https://www.cbioportal.org/api/studies/luad_cptac_gdc/clinical-data?clinicalDataType=SAMPLE&pageSize=100000
+TRACERx_421.xlsx,14346,2ce303154d479418cd2342af8edf3fdb247b90d7b3b20ee8117524519940e487,https://pmc-oa-opendata.s3.amazonaws.com/PMC10115649.1/41586_2023_5783_MOESM4_ESM.xlsx

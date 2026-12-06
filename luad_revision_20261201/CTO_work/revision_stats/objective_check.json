@@ -1,0 +1,8 @@
+{
+  "n": 383,
+  "lambda": 3,
+  "gene_penalty_factor": 1.06,
+  "equivalent_unnormalized_lambda": 1217.94,
+  "max_gene_gradient_residual": 3.2310364913926137e-06,
+  "max_clinical_gradient_residual": 0.000732528671923022
+}

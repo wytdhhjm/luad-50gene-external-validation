@@ -1,0 +1,3 @@
+country,cases_scored_individually,max_abs_difference_single_vs_vectorized_TCGA_risk,donor_baseline_multiplier,median_abs_change_fixed_vs_adaptive_risk,p90_abs_change_fixed_vs_adaptive_risk,changes_at_20_percent_fixed_vs_adaptive
+Sweden,89,3.3306690738754696e-16,0.7417525053004452,0.006404268893012821,0.017037965019311402,4
+France,84,2.7755575615628914e-16,0.7417525053004452,0.0054279741749745924,0.014002402935027625,2

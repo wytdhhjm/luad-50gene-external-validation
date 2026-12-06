@@ -1,0 +1,145 @@
+cohort,evaluation,reference,strategy,movement,n,observed_deaths_36m,censored_by_36m,known_alive_36m
+GSE68465 external,frozen,clinical,selective,up,6,3,0,3
+GSE68465 external,frozen,clinical,selective,down,20,1,3,16
+GSE68465 external,frozen,clinical,selective,both_above,108,30,12,66
+GSE68465 external,frozen,clinical,selective,both_below,31,1,4,26
+GSE68465 external,frozen,clinical,universal,up,7,3,0,4
+GSE68465 external,frozen,clinical,universal,down,23,1,3,19
+GSE68465 external,frozen,clinical,universal,both_above,105,30,12,63
+GSE68465 external,frozen,clinical,universal,both_below,30,1,4,25
+GSE68465 external,frozen,universal,selective,up,3,0,0,3
+GSE68465 external,frozen,universal,selective,down,1,0,0,1
+GSE68465 external,frozen,universal,selective,both_above,111,33,12,66
+GSE68465 external,frozen,universal,selective,both_below,50,2,7,41
+GSE68465 external,crossfit,clinical,selective,up,17,4,3,10
+GSE68465 external,crossfit,clinical,selective,down,10,2,2,6
+GSE68465 external,crossfit,clinical,selective,both_above,54,21,5,28
+GSE68465 external,crossfit,clinical,selective,both_below,84,8,9,67
+GSE68465 external,crossfit,clinical,universal,up,21,5,3,13
+GSE68465 external,crossfit,clinical,universal,down,11,2,2,7
+GSE68465 external,crossfit,clinical,universal,both_above,53,21,5,27
+GSE68465 external,crossfit,clinical,universal,both_below,80,7,9,64
+GSE68465 external,crossfit,universal,selective,up,1,0,0,1
+GSE68465 external,crossfit,universal,selective,down,4,1,0,3
+GSE68465 external,crossfit,universal,selective,both_above,70,25,8,37
+GSE68465 external,crossfit,universal,selective,both_below,90,9,11,70
+GSE68465 external,crossfit_minus_frozen,frozen_clinical,crossfit_clinical,up,0,0,0,0
+GSE68465 external,crossfit_minus_frozen,frozen_clinical,crossfit_clinical,down,64,8,8,48
+GSE68465 external,crossfit_minus_frozen,frozen_clinical,crossfit_clinical,both_above,64,23,7,34
+GSE68465 external,crossfit_minus_frozen,frozen_clinical,crossfit_clinical,both_below,37,4,4,29
+GSE68465 external,crossfit_minus_frozen,frozen_universal,crossfit_universal,up,0,0,0,0
+GSE68465 external,crossfit_minus_frozen,frozen_universal,crossfit_universal,down,38,7,4,27
+GSE68465 external,crossfit_minus_frozen,frozen_universal,crossfit_universal,both_above,74,26,8,40
+GSE68465 external,crossfit_minus_frozen,frozen_universal,crossfit_universal,both_below,53,2,7,44
+GSE68465 external,crossfit_minus_frozen,frozen_selective,crossfit_selective,up,0,0,0,0
+GSE68465 external,crossfit_minus_frozen,frozen_selective,crossfit_selective,down,43,8,4,31
+GSE68465 external,crossfit_minus_frozen,frozen_selective,crossfit_selective,both_above,71,25,8,38
+GSE68465 external,crossfit_minus_frozen,frozen_selective,crossfit_selective,both_below,51,2,7,42
+GSE31210,frozen,clinical,selective,up,11,0,0,11
+GSE31210,frozen,clinical,selective,down,46,2,3,41
+GSE31210,frozen,clinical,selective,both_above,96,13,12,71
+GSE31210,frozen,clinical,selective,both_below,51,1,1,49
+GSE31210,frozen,clinical,universal,up,11,0,0,11
+GSE31210,frozen,clinical,universal,down,48,2,3,43
+GSE31210,frozen,clinical,universal,both_above,94,13,12,69
+GSE31210,frozen,clinical,universal,both_below,51,1,1,49
+GSE31210,frozen,universal,selective,up,2,0,0,2
+GSE31210,frozen,universal,selective,down,0,0,0,0
+GSE31210,frozen,universal,selective,both_above,105,13,12,80
+GSE31210,frozen,universal,selective,both_below,97,3,4,90
+GSE31210,crossfit,clinical,selective,up,7,2,1,4
+GSE31210,crossfit,clinical,selective,down,0,0,0,0
+GSE31210,crossfit,clinical,selective,both_above,2,0,0,2
+GSE31210,crossfit,clinical,selective,both_below,195,14,15,166
+GSE31210,crossfit,clinical,universal,up,8,2,1,5
+GSE31210,crossfit,clinical,universal,down,0,0,0,0
+GSE31210,crossfit,clinical,universal,both_above,2,0,0,2
+GSE31210,crossfit,clinical,universal,both_below,194,14,15,165
+GSE31210,crossfit,universal,selective,up,0,0,0,0
+GSE31210,crossfit,universal,selective,down,1,0,0,1
+GSE31210,crossfit,universal,selective,both_above,9,2,1,6
+GSE31210,crossfit,universal,selective,both_below,194,14,15,165
+GSE31210,crossfit_minus_frozen,frozen_clinical,crossfit_clinical,up,0,0,0,0
+GSE31210,crossfit_minus_frozen,frozen_clinical,crossfit_clinical,down,140,15,15,110
+GSE31210,crossfit_minus_frozen,frozen_clinical,crossfit_clinical,both_above,2,0,0,2
+GSE31210,crossfit_minus_frozen,frozen_clinical,crossfit_clinical,both_below,62,1,1,60
+GSE31210,crossfit_minus_frozen,frozen_universal,crossfit_universal,up,0,0,0,0
+GSE31210,crossfit_minus_frozen,frozen_universal,crossfit_universal,down,95,11,11,73
+GSE31210,crossfit_minus_frozen,frozen_universal,crossfit_universal,both_above,10,2,1,7
+GSE31210,crossfit_minus_frozen,frozen_universal,crossfit_universal,both_below,99,3,4,92
+GSE31210,crossfit_minus_frozen,frozen_selective,crossfit_selective,up,0,0,0,0
+GSE31210,crossfit_minus_frozen,frozen_selective,crossfit_selective,down,98,11,11,76
+GSE31210,crossfit_minus_frozen,frozen_selective,crossfit_selective,both_above,9,2,1,6
+GSE31210,crossfit_minus_frozen,frozen_selective,crossfit_selective,both_below,97,3,4,90
+GSE50081,frozen,clinical,selective,up,6,2,0,4
+GSE50081,frozen,clinical,selective,down,13,2,4,7
+GSE50081,frozen,clinical,selective,both_above,98,25,10,63
+GSE50081,frozen,clinical,selective,both_below,10,0,0,10
+GSE50081,frozen,clinical,universal,up,6,2,0,4
+GSE50081,frozen,clinical,universal,down,14,2,4,8
+GSE50081,frozen,clinical,universal,both_above,97,25,10,62
+GSE50081,frozen,clinical,universal,both_below,10,0,0,10
+GSE50081,frozen,universal,selective,up,1,0,0,1
+GSE50081,frozen,universal,selective,down,0,0,0,0
+GSE50081,frozen,universal,selective,both_above,103,27,10,66
+GSE50081,frozen,universal,selective,both_below,23,2,4,17
+GSE50081,crossfit,clinical,selective,up,15,6,2,7
+GSE50081,crossfit,clinical,selective,down,13,0,2,11
+GSE50081,crossfit,clinical,selective,both_above,58,16,8,34
+GSE50081,crossfit,clinical,selective,both_below,41,7,2,32
+GSE50081,crossfit,clinical,universal,up,17,7,2,8
+GSE50081,crossfit,clinical,universal,down,13,0,2,11
+GSE50081,crossfit,clinical,universal,both_above,58,16,8,34
+GSE50081,crossfit,clinical,universal,both_below,39,6,2,31
+GSE50081,crossfit,universal,selective,up,0,0,0,0
+GSE50081,crossfit,universal,selective,down,2,1,0,1
+GSE50081,crossfit,universal,selective,both_above,73,22,10,41
+GSE50081,crossfit,universal,selective,both_below,52,6,4,42
+GSE50081,crossfit_minus_frozen,frozen_clinical,crossfit_clinical,up,0,0,0,0
+GSE50081,crossfit_minus_frozen,frozen_clinical,crossfit_clinical,down,40,11,4,25
+GSE50081,crossfit_minus_frozen,frozen_clinical,crossfit_clinical,both_above,71,16,10,45
+GSE50081,crossfit_minus_frozen,frozen_clinical,crossfit_clinical,both_below,16,2,0,14
+GSE50081,crossfit_minus_frozen,frozen_universal,crossfit_universal,up,0,0,0,0
+GSE50081,crossfit_minus_frozen,frozen_universal,crossfit_universal,down,28,4,0,24
+GSE50081,crossfit_minus_frozen,frozen_universal,crossfit_universal,both_above,75,23,10,42
+GSE50081,crossfit_minus_frozen,frozen_universal,crossfit_universal,both_below,24,2,4,18
+GSE50081,crossfit_minus_frozen,frozen_selective,crossfit_selective,up,0,0,0,0
+GSE50081,crossfit_minus_frozen,frozen_selective,crossfit_selective,down,31,5,0,26
+GSE50081,crossfit_minus_frozen,frozen_selective,crossfit_selective,both_above,73,22,10,41
+GSE50081,crossfit_minus_frozen,frozen_selective,crossfit_selective,both_below,23,2,4,17
+GSE37745,frozen,clinical,selective,up,4,2,0,2
+GSE37745,frozen,clinical,selective,down,15,1,0,14
+GSE37745,frozen,clinical,selective,both_above,56,27,0,29
+GSE37745,frozen,clinical,selective,both_below,14,3,0,11
+GSE37745,frozen,clinical,universal,up,4,2,0,2
+GSE37745,frozen,clinical,universal,down,15,1,0,14
+GSE37745,frozen,clinical,universal,both_above,56,27,0,29
+GSE37745,frozen,clinical,universal,both_below,14,3,0,11
+GSE37745,frozen,universal,selective,up,0,0,0,0
+GSE37745,frozen,universal,selective,down,0,0,0,0
+GSE37745,frozen,universal,selective,both_above,60,29,0,31
+GSE37745,frozen,universal,selective,both_below,29,4,0,25
+GSE37745,crossfit,clinical,selective,up,0,0,0,0
+GSE37745,crossfit,clinical,selective,down,0,0,0,0
+GSE37745,crossfit,clinical,selective,both_above,87,31,0,56
+GSE37745,crossfit,clinical,selective,both_below,2,2,0,0
+GSE37745,crossfit,clinical,universal,up,0,0,0,0
+GSE37745,crossfit,clinical,universal,down,3,0,0,3
+GSE37745,crossfit,clinical,universal,both_above,84,31,0,53
+GSE37745,crossfit,clinical,universal,both_below,2,2,0,0
+GSE37745,crossfit,universal,selective,up,3,0,0,3
+GSE37745,crossfit,universal,selective,down,0,0,0,0
+GSE37745,crossfit,universal,selective,both_above,84,31,0,53
+GSE37745,crossfit,universal,selective,both_below,2,2,0,0
+GSE37745,crossfit_minus_frozen,frozen_clinical,crossfit_clinical,up,16,3,0,13
+GSE37745,crossfit_minus_frozen,frozen_clinical,crossfit_clinical,down,0,0,0,0
+GSE37745,crossfit_minus_frozen,frozen_clinical,crossfit_clinical,both_above,71,28,0,43
+GSE37745,crossfit_minus_frozen,frozen_clinical,crossfit_clinical,both_below,2,2,0,0
+GSE37745,crossfit_minus_frozen,frozen_universal,crossfit_universal,up,24,2,0,22
+GSE37745,crossfit_minus_frozen,frozen_universal,crossfit_universal,down,0,0,0,0
+GSE37745,crossfit_minus_frozen,frozen_universal,crossfit_universal,both_above,60,29,0,31
+GSE37745,crossfit_minus_frozen,frozen_universal,crossfit_universal,both_below,5,2,0,3
+GSE37745,crossfit_minus_frozen,frozen_selective,crossfit_selective,up,27,2,0,25
+GSE37745,crossfit_minus_frozen,frozen_selective,crossfit_selective,down,0,0,0,0
+GSE37745,crossfit_minus_frozen,frozen_selective,crossfit_selective,both_above,60,29,0,31
+GSE37745,crossfit_minus_frozen,frozen_selective,crossfit_selective,both_below,2,2,0,0

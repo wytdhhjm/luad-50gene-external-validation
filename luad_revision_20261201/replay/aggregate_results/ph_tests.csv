@@ -1,0 +1,20 @@
+"model","term","chisq","df","p"
+"Clinical, full follow-up","age",1.61089409120896,1,0.204366165973034
+"Clinical, full follow-up","male",4.49747225546785,1,0.033944996476149
+"Clinical, full follow-up","stage_ii",3.80249330733817,1,0.0511763235807429
+"Clinical, full follow-up","GLOBAL",9.88365271085236,3,0.0195814662535563
+"Clinical (primary)","age",0.258382174610535,1,0.611233807264059
+"Clinical (primary)","male",6.19379444591718,1,0.0128199021637892
+"Clinical (primary)","stage_ii",1.98231303792578,1,0.159146944978395
+"Clinical (primary)","GLOBAL",7.98022943706868,3,0.0464220756288775
+"Clinical, sex-stratified","age",0.319829961328931,1,0.571709849879462
+"Clinical, sex-stratified","stage_ii",1.54919905891564,1,0.21325372041951
+"Clinical, sex-stratified","GLOBAL",1.795357546513,2,0.407514496273561
+"Clinical + Shedden clusters","age",0.407374462532004,1,0.52330514158469
+"Clinical + Shedden clusters","male",6.15512283610636,1,0.0131032015965804
+"Clinical + Shedden clusters","stage_ii",2.3085233464489,1,0.128666230639238
+"Clinical + Shedden clusters","A4",0.0135024684081445,1,0.907493939877921
+"Clinical + Shedden clusters","A5",0.0445597095610492,1,0.832815709816106
+"Clinical + Shedden clusters","A6",0.372331982365542,1,0.541735873897119
+"Clinical + Shedden clusters","A12",2.71990598429797,1,0.099103852553194
+"Clinical + Shedden clusters","GLOBAL",12.9206779714712,7,0.0740648048090703

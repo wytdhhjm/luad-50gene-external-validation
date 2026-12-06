@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Cite this repository when reusing the analysis or model parameters."
+type: software
+title: "Analysis code for the incremental value of a 50-gene expression score in resected stage I–II lung adenocarcinoma"
+authors:
+  - family-names: Wu
+    given-names: Yitao
+    affiliation: School of Basic Medical Sciences, Xinjiang Medical University
+    orcid: "https://orcid.org/0009-0003-5875-3961"
+keywords:
+  - lung adenocarcinoma
+  - prognostic models
+  - external validation

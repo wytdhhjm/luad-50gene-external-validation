@@ -1,0 +1,21 @@
+{
+  "gdc_query_url": "https://api.gdc.cancer.gov/cases",
+  "gdc_case_category_sha256": "1d6223d3b908d57c40d396a478bdd010942c3ae40d729b237075f143f2af76b8",
+  "bootstrap_seed": 193712,
+  "bootstrap_replicates": 2000,
+  "inputs_sha256": {
+    "revision/ablation/results/coefficients.csv": "ca741280eb121fa3e76eb03d942d30d6d41d633b7393784c56e80f13c1b75e61",
+    "revision/pathology/results/coefficients.csv": "7acde0b082849f84bcd018befc5c0ee9616ab683307b1f3183d8ec67e7edbf31",
+    "revision/pathology/results/baseline.csv": "d992ee649a499d6d221b1e53e9637b582fedf7b2e45f9c10da9532836d3b6cf6",
+    "raw-run/分析数据/modeling_v2/predictions_36m.csv": "4a1c9f532a54e8ede379f260de7f6e26ad9c787b2361a0e89809050145e71838",
+    "raw-run/公共数据/TCGA-LUAD_PanCancerAtlas/data_clinical_patient.txt": "2c347251474ec48a365e9b9dcd3b86a7106a6bbf69469ec4b740ba4d92695df7",
+    "raw-run/分析数据/clinical/TCGA-LUAD.csv": "595543f0776c6ad2bbb3f596d08cb115392d93d44e882f51209118c44404f032",
+    "raw-run/分析数据/expression/TCGA-LUAD.tsv.gz": "9b5a01330836c947c2d2600074384cd4db98db22d2fb4b05ef6090fbb936f00f",
+    "raw-run/分析数据/clinical/GSE68465.csv": "eec11ba74c3eb30fd75b1bd12b938b8ade906a1e9279f3e78223d40e299d6e00",
+    "raw-run/分析数据/expression/GSE68465.tsv.gz": "1fa171837ff6e99c1a98e48a41138eea4c9135c10fdaec02ea630e9fb0dd876a",
+    "raw-run/公共数据/GSE68465/GSE68465_series_matrix.txt.gz": "f4a74ef436302e016029df8cea8e01a1a36c98d087501c78668e05727d38bdbf",
+    "raw-run/分析数据/clinical/GSE50081.csv": "cefecd63caad77f91198cfe96c84f0930a959f882e92f5c3834ad1874f15cbc9",
+    "raw-run/分析数据/expression/GSE50081.tsv.gz": "529804b5605c55ebb59bf76d58bf8ba6ef38da443e4242fbee1b296217526c87",
+    "raw-run/公共数据/GSE50081/GSE50081_series_matrix.txt.gz": "6f987e2f59a4542cbb563fa6cbd289b7f7ae35d034fd64abb2735c844cea99a3"
+  }
+}

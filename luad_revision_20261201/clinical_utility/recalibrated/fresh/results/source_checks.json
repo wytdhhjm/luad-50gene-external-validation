@@ -1,0 +1,61 @@
+{
+  "matrix_url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE30nnn/GSE30219/matrix/GSE30219_series_matrix.txt.gz",
+  "matrix_sha256": "c587ad74755691a6084d0d8fc57213e88e44cc98bce7ac910b89cc0b88bacc42",
+  "eligible": 84,
+  "gene_count": 50,
+  "platform": "GPL570",
+  "mapped_probes": 108,
+  "n_arrays": 307,
+  "n_complete_adeno": 85,
+  "stage_I": 81,
+  "stage_II": 3,
+  "deaths_by_36": 25,
+  "censored_by_36": 0,
+  "target_raw_labels": 1,
+  "target_informative_cel_labels": [
+    "EBA_014_U133_2"
+  ],
+  "target_unique_lab_labels": 84,
+  "same_GSM": 0,
+  "raw_labels_vs_donors": {
+    "GSE68465 external": {
+      "donor_raw_labels": 165,
+      "common_raw": 0,
+      "common_lab_labels": 0
+    },
+    "GSE31210": {
+      "donor_raw_labels": 0,
+      "common_raw": 0,
+      "common_lab_labels": 0
+    },
+    "GSE50081": {
+      "donor_raw_labels": 127,
+      "common_raw": 0,
+      "common_lab_labels": 0
+    },
+    "GSE37745": {
+      "donor_raw_labels": 89,
+      "common_raw": 0,
+      "common_lab_labels": 0
+    }
+  },
+  "donor_counts": {
+    "GSE68465 external": 165,
+    "GSE31210": 204,
+    "GSE50081": 127,
+    "GSE37745": 89
+  },
+  "baseline_multipliers": {
+    "clinical": 0.6793745500922267,
+    "ridge": 0.6698875360460407
+  },
+  "r_survival_multipliers": {
+    "clinical": 0.679374550092227,
+    "ridge": 0.669887536046041
+  },
+  "random_seed": 302192026,
+  "coefficient_sha256": "ca741280eb121fa3e76eb03d942d30d6d41d633b7393784c56e80f13c1b75e61",
+  "baseline_sha256": "16018235f81daeefea6148f59977880e52f55c0fb2ffdf62ff8c09cd7215fcac",
+  "bimap_sha256": "2b0d31790d78c4a98135b20ce9cafdc87e114b615f7e970569dd7f4b7cd61724",
+  "gene_info_sha256": "9e098369b811fe8dfed94e9b834bf1a61862b02da7521cd71eef2b671ef0b173"
+}

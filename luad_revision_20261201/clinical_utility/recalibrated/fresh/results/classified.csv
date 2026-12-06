@@ -1,0 +1,11 @@
+baseline,strategy,assessed,tests,assessed_deaths,assessed_alive
+original,clinical,69,0,23,46
+original,universal,50,84,22,28
+original,selective,54,63,22,32
+original,all,84,0,25,59
+original,none,0,0,0,0
+updated,clinical,10,0,4,6
+updated,universal,20,84,10,10
+updated,selective,19,57,9,10
+updated,all,84,0,25,59
+updated,none,0,0,0,0

@@ -1,0 +1,71 @@
+{
+  "RNA_cohort": {
+    "patients": 129,
+    "deaths_36": 26
+  },
+  "region_and_patient_and_tumour_match": {
+    "patients": 129,
+    "deaths_36": 26
+  },
+  "whole_tumour_pattern": {
+    "patients": 129,
+    "deaths_36": 26
+  },
+  "regional_pattern_available": {
+    "patients": 96,
+    "deaths_36": 17
+  },
+  "mucinous_excluded": {
+    "patients": 14,
+    "deaths_36": 3
+  },
+  "predominant_high": {
+    "patients": 45,
+    "deaths_36": 15
+  },
+  "predominant_low_or_intermediate": {
+    "patients": 70,
+    "deaths_36": 8
+  },
+  "analysed": {
+    "patients": 115,
+    "deaths_36": 23
+  },
+  "input_coefficient_sha256": {
+    "coefficients.csv_ablation": "ca741280eb121fa3e76eb03d942d30d6d41d633b7393784c56e80f13c1b75e61",
+    "coefficients.csv_pathology": "7acde0b082849f84bcd018befc5c0ee9616ab683307b1f3183d8ec67e7edbf31"
+  },
+  "early_censored_36": 7,
+  "known_beyond_36": 85,
+  "censor_survival_36": 0.9278998763513273,
+  "replicates": 2000,
+  "failed_replicates": 0,
+  "seed": 20261202,
+  "folds": [
+    {
+      "fold": 1,
+      "n": 23,
+      "deaths_36": 2
+    },
+    {
+      "fold": 2,
+      "n": 23,
+      "deaths_36": 5
+    },
+    {
+      "fold": 3,
+      "n": 23,
+      "deaths_36": 6
+    },
+    {
+      "fold": 4,
+      "n": 23,
+      "deaths_36": 5
+    },
+    {
+      "fold": 5,
+      "n": 23,
+      "deaths_36": 5
+    }
+  ]
+}

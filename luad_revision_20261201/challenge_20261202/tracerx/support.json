@@ -1,0 +1,13 @@
+{
+  "eligible_by_clinical_fields": 176,
+  "scored": 129,
+  "genes": 50,
+  "early_deaths": 26,
+  "early_censored": 8,
+  "known_beyond_36": 95,
+  "censor_survival_at_36": 0.9263318705862634,
+  "km_mortality_at_36": 0.20499970700451853,
+  "mean_predicted_clinical": 0.3189626396427542,
+  "mean_predicted_ridge": 0.3200061900758932,
+  "stage_ii": 43
+}

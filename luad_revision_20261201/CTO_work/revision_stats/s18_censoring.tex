@@ -1,0 +1,20 @@
+\clearpage\stitle{S18. Censoring sensitivity at Moffitt}
+At 36 months 70 of 321 patients had died, 190 had been censored earlier and 61 remained under observation beyond 36 months. The Kaplan--Meier probability of remaining uncensored was 0.268. The primary model used marginal censoring weights. A sensitivity model estimated censoring hazards through 36 months with age, sex, stage II and the frozen molecular linear predictor as covariates in a Cox model. Deaths left the censoring risk set before withdrawals tied at the same time. The Breslow baseline yielded a separate censoring survival curve for each patient. Cases received $1/G(T_i^-\mid X_i)$, and controls received $1/G(36\mid X_i)$. Earlier censorings received zero weight. AUC weighted both cases and controls. Brier loss was divided by the full sample size.
+
+\paragraph{Table S18. Distribution of the censoring weights and sensitivity of paired model differences.}
+\begin{center}\small\begin{tabular}{@{}lrrrrr@{}}\toprule
+Censoring model & Positive & Zero & Median & 99th percentile & Maximum\\
+\midrule
+Marginal KM & 131 & 190 & 2.60 & 3.73 & 3.73\\
+Conditional Cox & 131 & 190 & 2.37 & 4.83 & 5.07\\
+\bottomrule\end{tabular}\end{center}
+Quantiles above refer to the 131 patients contributing positive weights. Including all 321 patients gives a median of zero for both methods. In the sensitivity analysis we capped each positive weight at the 99th percentile of positive weights calculated separately in each resample.
+\begin{center}\small\begin{tabular}{@{}llrr@{}}\toprule
+Censoring model & Weights & $\Delta$Brier (95\% CI) & $\Delta$AUC (95\% CI)\\
+\midrule
+Marginal & Full & $-0.0169$ ($-0.0296$, $-0.0033$) & $+0.0836$ ($+0.0146$, $+0.1544$)\\
+Marginal & Capped & $-0.0169$ ($-0.0296$, $-0.0033$) & $+0.0836$ ($+0.0146$, $+0.1544$)\\
+Conditional & Full & $-0.0137$ ($-0.0264$, $-0.0003$) & $+0.0697$ ($+0.0027$, $+0.1385$)\\
+Conditional & Capped & $-0.0137$ ($-0.0267$, $-0.0007$) & $+0.0702$ ($+0.0038$, $+0.1394$)\\
+\bottomrule\end{tabular}\end{center}
+Both rows in each comparison used the same frozen outcome predictions. The 10,000 paired bootstrap samples refitted the censoring distribution, recalculated its weights and retained patients' paired predictions. The table reports pointwise percentile intervals for this post hoc analysis. Conditional weighting attenuated both estimates, while capping the weights had little effect.

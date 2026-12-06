@@ -1,0 +1,51 @@
+{
+  "matrix_url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE37nnn/GSE37745/matrix/GSE37745_series_matrix.txt.gz",
+  "publications": [
+    "https://pubmed.ncbi.nlm.nih.gov/23032747/"
+  ],
+  "array": "GPL570",
+  "source_processing": "RMA; deposited log scale",
+  "source_records": 196,
+  "complete_adenocarcinoma_all_stages": 106,
+  "eligible": 89,
+  "cases_36m": 33,
+  "earlier_censored": 0,
+  "stage_I": 70,
+  "stage_II": 19,
+  "overlapping_study_sample_identifiers": 0,
+  "gse50081_test_patients": 127,
+  "max_abs_reference_patient_prediction_error": 3.1086244689504383e-15,
+  "cluster_coverage": {
+    "A12": {
+      "expected": 274,
+      "found": 274
+    },
+    "A4": {
+      "expected": 193,
+      "found": 193
+    },
+    "A5": {
+      "expected": 63,
+      "found": 63
+    },
+    "A6": {
+      "expected": 441,
+      "found": 441
+    }
+  },
+  "source_sha256": "9a448a7f41796f4f664f5cfd343f1e962e63d5783268ae980b20c9e02c094ea8",
+  "annotation_sha256": {
+    "Homo_sapiens.gene_info.gz": "9e098369b811fe8dfed94e9b834bf1a61862b02da7521cd71eef2b671ef0b173",
+    "hgu133plus2.sqlite": "2b0d31790d78c4a98135b20ce9cafdc87e114b615f7e970569dd7f4b7cd61724",
+    "SHEDDEN_LUNG_CANCER_GOOD_SURVIVAL_A12.gmt": "07b73ca3957d65c0e1065f06f531fa73b4ebe2bb5a10d06e1ee61967bd76655c",
+    "SHEDDEN_LUNG_CANCER_GOOD_SURVIVAL_A4.gmt": "dc2b2b08580a48032ee2e0f105d1eb57461236a194f4dae15270ba750c9290d4",
+    "SHEDDEN_LUNG_CANCER_GOOD_SURVIVAL_A5.gmt": "73bb8b0700463df62d4c0cee119e2be6116cf9d42371dc0787e85933fb0a608b",
+    "SHEDDEN_LUNG_CANCER_POOR_SURVIVAL_A6.gmt": "55af5ecdcc86bf3a352ab3af5595fa622cf2ef4eed6add6ce028b5940bc0fbe5"
+  },
+  "model_sha256": {
+    "model_coefficients_complete.csv": "24a9a1d9de084c4907b3d221fe5efa8913797222aa619043c7f996cd633a8042",
+    "model_baselines.csv": "ee2ce0ec26c0352c6871b2bc01df41bbf49e130be59292d716763a0b563af9d7",
+    "predictions_36m.csv": "4a1c9f532a54e8ede379f260de7f6e26ad9c787b2361a0e89809050145e71838",
+    "performance_main.csv": "1ccaeb47677a6a7262ee5a418714d65cdf34ba364cd2913c0066fc60cc4906b1"
+  }
+}
