@@ -15,6 +15,10 @@ python luad_revision_20261201/CTO_work/revision_stats/predict_ridge.py
 
 The example calculates one hypothetical patient's 36-month risk from a synthetic profile set to the published Canadian reference means. It checks that an equivalent input on the untransformed scale gives the same risk. The example prints `0.21381577`. Platform annotation, assay preprocessing and the choice of an appropriate reference are inputs to this calculation.
 
+## Missing three-year outcomes
+
+The [follow-up analysis](followup/README.md) gives the complete-outcome ranges for the paired Brier score, AUC and deaths captured in two equal-sized lists. It includes [seven cohort summaries](followup/aggregate.csv), a synthetic example and exhaustive checks on small samples. Run `python followup/bounds.py --example` or `python followup/test_bounds.py -v` from the repository root. Both commands use only the Python standard library.
+
 ## Results and model parameters
 
 | Material | Location |
